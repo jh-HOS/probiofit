@@ -1,0 +1,55 @@
+{
+  "banner": null,
+  "card_notice": null,
+  "cards": [
+    {
+      "approval_ids": [
+        "appr-ind-g1"
+      ],
+      "display_name": "Lacticaseibacillus paracasei G1 (KCTC 00001) [골든 테스트용 가상 근거]",
+      "domain": "D2",
+      "level": "strain",
+      "strain_id": "lpa-d2"
+    }
+  ],
+  "empty": false,
+  "empty_reason": null,
+  "kb_version": "0.0.1",
+  "products": [],
+  "rules": [
+    "SW-4"
+  ],
+  "sections": [
+    {
+      "cards": [
+        {
+          "approval_ids": [
+            "appr-ind-g1"
+          ],
+          "display_name": "Lacticaseibacillus paracasei G1 (KCTC 00001) [골든 테스트용 가상 근거]",
+          "domain": "D2",
+          "level": "strain",
+          "strain_id": "lpa-d2"
+        }
+      ],
+      "domain": "D2",
+      "excluded": []
+    }
+  ],
+  "status": "ok",
+  "warnings": [
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-09",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-4",
+      "rule_id": "SW-4",
+      "text": "복용 중인 약을 임의로 바꾸거나 중단하지 마세요. 의사·약사와 상담하세요.",
+      "version": 1
+    }
+  ]
+}

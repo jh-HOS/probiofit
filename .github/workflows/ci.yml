@@ -1,0 +1,55 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ts:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npx --no-install playwright install --with-deps chromium firefox webkit
+      - run: npm run test:browser -w engine
+      - run: npm test
+
+  py:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PROBIOFIT_TEST_ADMIN_URL: postgresql+psycopg://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7 # review 미리보기가 node로 TS 엔진을 부른다(C7)
+        with:
+          node-version-file: .nvmrc
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked
+      - run: npm ci
+      - run: npm run build -w admin # 대시보드 E2E(D9, test_admin_e2e)가 admin/out을 서빙한다
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run python -m probiofit_backend.kb_budget kb/examples/valid/minimal.kb.json engine/golden/kb.json # NFR-5 예산(OFF·ON·80레코드 외삽)
+      - run: uv run pytest

@@ -1,0 +1,28 @@
+{
+  "name": "@probiofit/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-kb": "node scripts/prepare-kb.mjs",
+    "dev": "node scripts/prepare-kb.mjs && next dev",
+    "dev:published": "node scripts/prepare-kb.mjs --published && next dev",
+    "build": "npm run prepare-kb && next build",
+    "typecheck": "npm run prepare-kb && next typegen && tsc --noEmit",
+    "test": "node scripts/copy-lint-corpus.mjs && node scripts/build-channels.mjs --dev && node scripts/e2e-channels.mjs && node scripts/e2e-ag.mjs && node scripts/e2e-input.mjs && node scripts/e2e-status.mjs && node scripts/e2e-network.mjs && node scripts/e2e-privacy.mjs && node scripts/e2e-pages.mjs && node scripts/e2e-golden.mjs && node scripts/e2e-a11y.mjs && node scripts/e2e-products.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "axe-core": "4.14.0",
+    "playwright": "1.66.0",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@probiofit/engine": "0.0.0",
+    "next": "16.5.1",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  }
+}

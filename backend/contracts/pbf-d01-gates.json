@@ -1,0 +1,73 @@
+{
+  "dataset_id": "PBF-D01",
+  "gates": {
+    "token_present_rate": {
+      "measured_at": "2026-12-10T01:15:37+00:00",
+      "source_ingest_run": 1,
+      "keywords": [
+        "프로바이오틱스",
+        "유산균",
+        "비피더스",
+        "락토바실러스",
+        "Lactobacillus",
+        "Lacticaseibacillus",
+        "Lactiplantibacillus",
+        "Limosilactobacillus",
+        "Ligilactobacillus",
+        "Latilactobacillus",
+        "Levilactobacillus",
+        "Lentilactobacillus",
+        "Bifidobacterium",
+        "Streptococcus thermophilus",
+        "Lactococcus",
+        "Saccharomyces"
+      ],
+      "accession_pattern": "(ATCC|DSM|KCTC|KCCM|CGMCC|NCIMB|LMG|CNCM)\\s*[A-Z]?-?\\s*\\d+",
+      "known_codes": [
+        "GG",
+        "LGG",
+        "BB-12",
+        "BB12",
+        "HN019"
+      ],
+      "frame_size": 10625,
+      "n": 200,
+      "seed": 20261209,
+      "hits": 0,
+      "token_present_rate": 0.0,
+      "verdict": "위험",
+      "small_sample": false,
+      "hit_examples": [],
+      "thresholds": {
+        "normal": 0.2,
+        "caution": 0.05,
+        "small_n": 50
+      }
+    },
+    "kb_L1_rate": {
+      "measured_at": "2026-12-10T04:05:44+00:00",
+      "source_ingest_run": 1,
+      "frame_size": 10625,
+      "n": 200,
+      "seed": 20261209,
+      "kb_strains": 0,
+      "l1_hits": 0,
+      "kb_L1_rate": null,
+      "l1_basis": "C003 토큰 정확 일치만(수작업 L1 제외). D-5의 '수작업 포함 L1 제품 수'는 따로 센다",
+      "verdict": "산출 불가",
+      "small_sample": false,
+      "hit_examples": [],
+      "coverage_internal": {
+        "note": "백엔드 분석 전용(D-2). L2는 L1이 아닌 제품, L3는 L1·L2가 아닌 제품. KB·UI 제외",
+        "l2_species_only": 0,
+        "l3_genus_only": 0,
+        "no_kb_name": 200
+      },
+      "thresholds": {
+        "normal": 0.2,
+        "caution": 0.05,
+        "small_n": 50
+      }
+    }
+  }
+}

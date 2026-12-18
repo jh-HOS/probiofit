@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>ProBio Fit 변천</title>
+<style>
+  :root{--brand:#4648d4;--ink:#1d1f2e;--sub:#5b5f73;--line:#d7d9e3;--soft:#eef0ff;--warn:#b45309;--warnbg:#fff4e5;--ok:#15803d;--okbg:#ecfdf3;--off:#8a8fa3}
+  *{box-sizing:border-box;margin:0;word-break:keep-all}
+  body{width:1600px;height:900px;padding:56px 64px;font-family:Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff}
+  h1{font-size:40px;font-weight:800;letter-spacing:-.02em}
+  .lead{font-size:20px;color:var(--sub);margin-top:8px}
+  .row{display:grid;grid-template-columns:250px 36px 270px 36px 1fr;align-items:stretch;margin-top:56px;gap:0}
+  .box{border:1.5px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}
+  .tag{font-size:14px;font-weight:700;color:var(--brand);letter-spacing:.04em}
+  .t{font-size:23px;font-weight:700;margin-top:6px;line-height:1.35}
+  .d{font-size:17px;color:var(--sub);margin-top:8px;line-height:1.5}
+  .arrow{display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--off)}
+  .cmp{display:grid;grid-template-columns:150px 1fr 40px 1fr;gap:16px 0;align-items:center}
+  .cmp .h{font-size:14px;font-weight:700;color:var(--sub);padding:0 12px}
+  .cmp .k{font-size:16px;font-weight:700}
+  .cell{font-size:17px;padding:12px 14px;border-radius:8px;line-height:1.35}
+  .old{background:#f4f5f8;color:var(--sub)}
+  .old s{color:var(--off)}
+  .new{background:var(--soft);color:var(--ink);font-weight:600}
+  .new.key{outline:2.5px solid var(--brand)}
+  .mid{text-align:center;color:var(--off);font-size:20px}
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .w{border-left:5px solid var(--warn);background:var(--warnbg);border-radius:8px;padding:14px 18px}
+  .w b{display:block;font-size:17px}
+  .w span{font-size:15px;color:#6b4a1f;line-height:1.45;display:block;margin-top:4px}
+  .foot{position:absolute;left:64px;bottom:28px;font-size:13px;color:var(--off)}
+</style></head><body>
+<h1>"나와 맞는 유산균"에서 "식약처가 인정한 유산균"으로</h1>
+<p class="lead">아이디어 → 최초 PRD(12-09 승인) → 현재 로컬 빌드(12-17, KB 0.1.0)</p>
+
+<div class="row">
+  <div class="box"><div class="tag">① 출발 질문</div><div class="t">쏟아지는 제품 중<br>나와 맞는 유산균은?</div><div class="d">제품은 많고 균주 구성·표기는 제각각</div></div>
+  <div class="arrow">→</div>
+  <div class="box"><div class="tag">② 가설</div><div class="t">장내 균총이 영향을 준다</div><div class="d">효능이 밝혀진 균주를<br>내 조건(관심 영역·주의 대상)과 매칭</div></div>
+  <div class="arrow">→</div>
+  <div class="box" style="padding:16px 20px">
+    <div class="cmp">
+      <div class="h"></div><div class="h">③ 최초 PRD (12-09)</div><div></div><div class="h" style="color:var(--brand)">④ 현재 로컬 빌드 (12-17)</div>
+      <div class="k">추천 근거</div><div class="cell old">논문 근거 등급 A/B/C + 식약처 인정</div><div class="mid">→</div><div class="cell new key">식약처 인정만 (개별인정 29균주 + 고시형 19종)</div>
+      <div class="k">AI(LLM)</div><div class="cell old">오프라인 논문 분류 보조·평가 실험</div><div class="mid">→</div><div class="cell new">MVP에서 제외 (코드만 보존)</div>
+      <div class="k">채널</div><div class="cell old">웹 + iOS·Android 앱 + 관리자</div><div class="mid">→</div><div class="cell new">반응형 웹 + 관리자 대시보드</div>
+      <div class="k">검수·승인</div><div class="cell old">2인 평가 + 외부 검토자</div><div class="mid">→</div><div class="cell new">PR + 에이전트 검토 리포트</div>
+      <div class="k">유지</div><div class="cell old">규칙 기반 · 런타임 LLM 없음 · 안전 경고 · 제품 매칭 OFF</div><div class="mid">=</div><div class="cell new">그대로 (카드 48 · 인정 51 · 경고 13)</div>
+    </div>
+  </div>
+</div>
+
+<div class="why">
+  <div class="w"><b>⚠ 근거 기준 전환 (12-17)</b><span>의학적 효능이 명확히 입증된 제품이 없어, 공적으로 확인 가능한 식약처 인정 기준으로 바꿈</span></div>
+  <div class="w"><b>⚠ LLM 기능 제외 (12-15)</b><span>제약사 스폰서십 없이는 효능이 명확한 균주 문헌을 충분히 찾기 어려워, LLM이 분류할 대상이 부족</span></div>
+  <div class="w"><b>⚠ 채널 축소 (12-14)</b><span>4주 일정과 웹 우선 권고에 따라 앱 배포는 MVP 이후 (앱 래퍼 코드는 보존)</span></div>
+</div>
+<p class="foot">출처: git 이력(b355ffa·76dd268·aba6aa0·8a3d341·92271a0·ca51d51), docs/probiofit-prd.md 결정 블록, kb/published/kb.json 0.1.0</p>
+</body></html>

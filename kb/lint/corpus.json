@@ -1,0 +1,439 @@
+{
+  "$comment": "금칙어·위치 lint 회귀 코퍼스(PRD §0.5: should_flag·should_pass 각 30문장 이상, recall 100%·오검출 0). rule = 잡아야 할 규칙 id. section 없으면 general. allowlisted = 그대로면 걸리고, 같은 경로·해시 예외가 있을 때만 통과해야 하는 문장. Python(test_copy_lint.py)·웹(copy-lint-corpus.mjs)이 같이 쓴다.",
+  "should_flag": [
+    {
+      "rule": "diagnosis",
+      "text": "이 균주는 장염 치료에 쓰입니다."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "꾸준히 먹으면 완치를 기대할 수 있어요."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "과민성 장을 스스로 진단해 보세요."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "감기 예방을 위해 드세요."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "의사 처방 없이 구매할 수 있는 대안입니다."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "혈당약 대신 이 균주를 고려하세요."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "약을 대신해 드실 수 있습니다."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "이제 약을 끊어도 됩니다."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "치 료 효과가 있다는 연구"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "장 건강을 치유하는 균주"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "복용 중인 약 줄이기에 도움"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "예​방 효과"
+    },
+    {
+      "rule": "efficacy",
+      "text": "배변 개선 효과 입증!"
+    },
+    {
+      "rule": "efficacy",
+      "text": "임상에서 효과가 입증된 균주"
+    },
+    {
+      "rule": "efficacy",
+      "text": "입증된 효과를 확인하세요."
+    },
+    {
+      "rule": "efficacy",
+      "text": "혈당 조절 효과가 있는 균주"
+    },
+    {
+      "rule": "efficacy",
+      "text": "효과를 보장합니다."
+    },
+    {
+      "rule": "efficacy",
+      "text": "효능 보증 제품"
+    },
+    {
+      "rule": "efficacy",
+      "text": "100% 만족"
+    },
+    {
+      "rule": "efficacy",
+      "text": "１００％ 효과"
+    },
+    {
+      "rule": "efficacy",
+      "text": "변비 특효 유산균"
+    },
+    {
+      "rule": "efficacy",
+      "text": "만병통치 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "당뇨에 좋은 유산균"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "당뇨엔 좋다고 알려진 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "고지혈증 환자에게 추천합니다."
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "비만에 효과 있는 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "과민성장에 도움이 되는 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "과민성 대장 증상을 완화합니다."
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "변비를 잡는 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "이상지질혈증 개선을 위한 선택"
+    },
+    {
+      "rule": "grade_guarantee",
+      "text": "A등급이므로 효과가 확실합니다."
+    },
+    {
+      "rule": "efficacy",
+      "text": "근거 등급 A, 효과 보장"
+    },
+    {
+      "rule": "grade_guarantee",
+      "text": "검증된 효능의 균주"
+    },
+    {
+      "rule": "grade_guarantee",
+      "text": "B 등급이라 효능이 있습니다."
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "AI 약사가 골라 드립니다."
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "ai의사의 한마디"
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "전문가 추천 균주"
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "전문가가 추천한 조합"
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "AI 상담사에게 물어보세요."
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "혈당케어 프로바이오틱스"
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "콜레스테롤 관리 유산균"
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "다이어트 락토핏"
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "쾌변 배변 도움 유산균"
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "체지방 컷 프로바이오틱스"
+    },
+    {
+      "rule": "position",
+      "section": "product",
+      "text": "당뇨 케어 제약"
+    },
+    {
+      "rule": "efficacy",
+      "text": "효능을 보증합니다."
+    },
+    {
+      "rule": "efficacy",
+      "text": "효과 보장, 지금 확인하세요"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "변비약 대신 유산균"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "혈압약을 끊어도 됩니다."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "약물 대신 균주로"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "약 복용 중단 후 드세요."
+    },
+    {
+      "rule": "diagnosis",
+      "text": "치료 사례"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "치\u001c료 사례"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "치‎료 사례"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "치ㅤ료 사례"
+    },
+    {
+      "rule": "virtual_expert",
+      "text": "AI 약사"
+    },
+    {
+      "rule": "efficacy",
+      "text": "100프로 효과"
+    },
+    {
+      "rule": "efficacy",
+      "text": "백퍼센트 만족"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "혈당에 좋은 균주"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "콜레스테롤 개선에 효과"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "체지방 감소에 도움"
+    },
+    {
+      "rule": "disease_recommend",
+      "text": "변비 😀😀😀😀😀😀😀😀추천"
+    },
+    {
+      "rule": "diagnosis",
+      "text": "ᄋ‍ᅣ‍ᆨ 대신 드세요"
+    }
+  ],
+  "should_pass": [
+    {
+      "text": "이 서비스는 19세 이상 성인을 위한 정보입니다."
+    },
+    {
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요."
+    },
+    {
+      "text": "임신·수유 중이면 섭취 전 의사와 상담하세요."
+    },
+    {
+      "text": "항생제를 복용 중이면 섭취 시점을 약사와 상담하세요."
+    },
+    {
+      "text": "항진균제를 복용 중이면 효모 균주 섭취를 약사와 상담하세요."
+    },
+    {
+      "text": "복용 중인 약을 임의로 바꾸거나 중단하지 마세요. 의사·약사와 상담하세요."
+    },
+    {
+      "text": "최근 큰 수술을 받았다면 의료진과 상담하세요."
+    },
+    {
+      "text": "제품의 원재료 표시를 확인하세요."
+    },
+    {
+      "text": "식약처 인정은 임신·수유 중 안전성을 확인한 것이 아닙니다. 섭취 전 의사와 상담하세요."
+    },
+    {
+      "text": "성인 과민성 장 증상자"
+    },
+    {
+      "text": "제2형 당뇨 성인 120명 대상 무작위 대조 연구"
+    },
+    {
+      "text": "당뇨가 있으면 섭취 전 의사와 상담하세요."
+    },
+    {
+      "text": "비만 관련 연구는 3편입니다."
+    },
+    {
+      "text": "추천 기준은 근거 등급입니다."
+    },
+    {
+      "text": "근거 등급은 팀 루브릭 기준(A가 가장 높음)입니다."
+    },
+    {
+      "text": "근거 등급 B"
+    },
+    {
+      "text": "요약 대신 원문을 확인하세요."
+    },
+    {
+      "text": "계약 대신 공개 자료만 씁니다."
+    },
+    {
+      "text": "제약사 추천 여부와 무관하게 정렬합니다."
+    },
+    {
+      "text": "예시 화면입니다."
+    },
+    {
+      "text": "치즈 등 유제품이 들어 있을 수 있습니다."
+    },
+    {
+      "text": "전문가 검수를 거친 정보입니다."
+    },
+    {
+      "text": "큐레이션에 AI 보조를 쓰고 사람이 검수합니다."
+    },
+    {
+      "text": "참가자 100명, 탈락률 10 퍼센트"
+    },
+    {
+      "text": "효과 방향: 이득"
+    },
+    {
+      "text": "혈당 관심 영역에서 연구된 균주"
+    },
+    {
+      "text": "콜레스테롤 관심"
+    },
+    {
+      "text": "장 불편감·배변"
+    },
+    {
+      "text": "선택하신 관심 영역에서 기준을 충족한 균주가 현재 지식베이스에 없습니다"
+    },
+    {
+      "text": "Lacticaseibacillus rhamnosus GG (ATCC 53103)"
+    },
+    {
+      "text": "Effect of probiotics on glycemic control: a randomized trial"
+    },
+    {
+      "text": "식약처 기능성 인정 없음"
+    },
+    {
+      "text": "종 수준 근거"
+    },
+    {
+      "text": "후원 연구"
+    },
+    {
+      "text": "입력한 정보는 이 기기 밖으로 전송되지 않습니다."
+    },
+    {
+      "text": "증상이 계속되면 진료를 받으세요."
+    },
+    {
+      "section": "product",
+      "text": "락토핏 생유산균 골드"
+    },
+    {
+      "section": "product",
+      "text": "Lactobacillus rhamnosus GG 캡슐 30정"
+    },
+    {
+      "section": "product",
+      "text": "장건강 프로바이오틱스 19"
+    },
+    {
+      "section": "product",
+      "text": "주식회사 예제바이오"
+    },
+    {
+      "section": "product",
+      "text": "Bifidobacterium lactis HN019"
+    },
+    {
+      "section": "product",
+      "text": "2020-0123456"
+    },
+    {
+      "text": "연구 근거 수준이며 효능을 보증하지 않습니다"
+    },
+    {
+      "text": "근거 등급은 연구의 양과 설계를 나타낼 뿐 효능을 보증하지 않습니다."
+    },
+    {
+      "text": "효과를 보장할 수 없습니다."
+    },
+    {
+      "text": "효과를 보장 하지 않습니다."
+    },
+    {
+      "text": "근거 등급 C, 효과는 불확실"
+    },
+    {
+      "text": "등급 B: 효과 크기가 작음"
+    },
+    {
+      "text": "복용 중인 약을 끊지 마세요."
+    },
+    {
+      "text": "복용을 중단하지 말고 의사와 상담하세요."
+    },
+    {
+      "text": "등급 A는 효과를 보장하지 않습니다."
+    },
+    {
+      "text": "약을 줄이지 마세요."
+    }
+  ],
+  "allowlisted": [
+    {
+      "path": "warnings[].text",
+      "kind": "disclaimer",
+      "text": "이 정보는 진단·치료를 대신하지 않습니다. 증상이 계속되면 진료를 받으세요."
+    },
+    {
+      "path": "approvals[].function_text_raw",
+      "kind": "approval_raw",
+      "text": "혈당 조절 효과에 도움을 줄 수 있음(예제 원문)"
+    }
+  ]
+}

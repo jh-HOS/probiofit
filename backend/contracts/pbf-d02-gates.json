@@ -1,0 +1,82 @@
+{
+  "dataset_id": "PBF-D02",
+  "gates": {
+    "domain_distribution": {
+      "measured_at": "2026-12-10T01:45:26+00:00",
+      "source_ingest_run": 6,
+      "api_total_count": 788,
+      "domain_patterns": {
+        "D1": "배변|변비|(?<![가-힣])장\\s*(내|건강|기능|운동)",
+        "D2": "혈당",
+        "D3": "콜레스테롤",
+        "D4": "체지방"
+      },
+      "strain_name_rule": "token_rate.KEYWORDS 또는 Bacillus coagulans|Weissella|(?<![A-Za-z])(?-i:[LB])\\.\\s?[a-z]{4,}, 단 '발효'가 들면 '프로바이오틱스' 표기가 있을 때만",
+      "quality": {
+        "rows": 788,
+        "rows_match_api_total": true,
+        "missing_field_rows": 0,
+        "duplicate_recognition_no": [
+          "2007-10",
+          "2007-11",
+          "2007-20",
+          "2007-7"
+        ],
+        "blank_function_text": 184
+      },
+      "strain_ingredient_total": 43,
+      "strain_blank_function_text": 29,
+      "domains": {
+        "D1": {
+          "all_ingredients": 14,
+          "all_recognitions": 16,
+          "strain_ingredients": 3,
+          "strain_recognitions": 4,
+          "strain_examples": [
+            "2009-28 프로바이오틱스(드시모네)",
+            "2022-16 Bacillus coagulans Unique IS-2 프로바이오틱스",
+            "2022-45 Bacillus coagulans Unique IS-2 프로바이오틱스",
+            "2023-34 Bacillus coagulans SNZ 1969 프로바이오틱스"
+          ]
+        },
+        "D2": {
+          "all_ingredients": 28,
+          "all_recognitions": 31,
+          "strain_ingredients": 1,
+          "strain_recognitions": 1,
+          "strain_examples": [
+            "2022-21 Lactiplantibacillus plantarum HAC01 프로바이오틱스"
+          ]
+        },
+        "D3": {
+          "all_ingredients": 17,
+          "all_recognitions": 20,
+          "strain_ingredients": 1,
+          "strain_recognitions": 2,
+          "strain_examples": [
+            "2022-14 유산균복합물(AB-LIFE®)",
+            "2022-15 유산균복합물(AB-LIFE®)"
+          ]
+        },
+        "D4": {
+          "all_ingredients": 70,
+          "all_recognitions": 94,
+          "strain_ingredients": 2,
+          "strain_recognitions": 2,
+          "strain_examples": [
+            "2014-5 Lactobacillus gasseri BNR17",
+            "2023-2 Bifidobacterium breve B-3 프로바이오틱스"
+          ]
+        }
+      },
+      "drop_candidates": [
+        "D2",
+        "D3"
+      ],
+      "drop_domain": null,
+      "rule": "D2~D4 중 strain_ingredients 최소를 축소, 동률이면 drop_domain=null",
+      "default_drop": "D4",
+      "decision": "보류(2026-12-10 사용자 결정): D2·D3 균주 원료 1개로 동률, 균주 원료 43개 중 29개가 기능성 내용 공란이라 과소 집계. §7.1의 다른 기준인 검수 가능한 균주 RCT 수를 B6(PubMed) 이후 재서 확정. 기본값 D4는 실측상 D2·D3보다 많아 근거 없음"
+    }
+  }
+}

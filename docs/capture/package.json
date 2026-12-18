@@ -1,0 +1,10 @@
+{
+  "name": "probiofit-doc-build",
+  "private": true,
+  "type": "module",
+  "description": "사용설명서·발표자료 생성 도구(앱 워크스페이스와 분리)",
+  "dependencies": {
+    "docx": "9.17.0",
+    "pptxgenjs": "4.0.1"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PBF-D15 Experiment run record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "experiment",
+    "executed_at",
+    "model",
+    "prompt_sha256",
+    "schema_sha256",
+    "package_versions",
+    "split_seed",
+    "repeat",
+    "metrics",
+    "frozen_baseline",
+    "exploratory"
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "properties": {
+    "run_id": { "type": "string", "minLength": 1 },
+    "experiment": { "enum": ["M01", "M02"] },
+    "executed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}[Tt][0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?([Zz]|[+-][0-9]{2}:[0-9]{2})(?![\\s\\S])"
+    },
+    "model": { "type": ["string", "null"], "minLength": 1 },
+    "prompt_sha256": {
+      "anyOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }]
+    },
+    "schema_sha256": {
+      "anyOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }]
+    },
+    "package_versions": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "split_seed": { "type": "string", "minLength": 1 },
+    "repeat": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Zero records configuration freeze before the first test run."
+    },
+    "metrics": { "type": "object" },
+    "frozen_baseline": { "type": "boolean" },
+    "exploratory": { "type": "boolean" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "experiment": { "const": "M02" } } },
+      "then": {
+        "properties": {
+          "model": { "type": "string" },
+          "prompt_sha256": { "$ref": "#/$defs/sha256" },
+          "schema_sha256": { "$ref": "#/$defs/sha256" }
+        }
+      },
+      "else": {
+        "properties": {
+          "model": { "type": "null" },
+          "prompt_sha256": { "type": "null" },
+          "schema_sha256": { "type": "null" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "repeat": { "const": 0 } } },
+      "then": {
+        "properties": {
+          "experiment": { "const": "M02" },
+          "frozen_baseline": { "const": true },
+          "metrics": { "maxProperties": 0 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "frozen_baseline": { "const": true } } },
+      "then": { "properties": { "exploratory": { "const": false } } }
+    }
+  ]
+}

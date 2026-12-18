@@ -1,0 +1,174 @@
+{
+  "base_kb_version": "0.1.0",
+  "changes": [
+    {
+      "action": "upsert",
+      "after": {
+        "domains": [
+          "D1"
+        ],
+        "id": "appr-notified-lrh",
+        "ingredient_name": "수정된 예제 원료명",
+        "level": "species",
+        "recognition_no": null,
+        "source": "mfds_code",
+        "strain_ids": [
+          "lrh-gg"
+        ],
+        "type": "notified"
+      },
+      "before": {
+        "domains": [
+          "D1"
+        ],
+        "id": "appr-notified-lrh",
+        "ingredient_name": "프로바이오틱스(고시형, 예제)",
+        "level": "species",
+        "recognition_no": null,
+        "source": "mfds_code",
+        "strain_ids": [
+          "lrh-gg"
+        ],
+        "type": "notified"
+      },
+      "entity_key": "appr-notified-lrh",
+      "fields": [
+        {
+          "after": "수정된 예제 원료명",
+          "before": "프로바이오틱스(고시형, 예제)",
+          "field": "ingredient_name"
+        }
+      ],
+      "kind": "changed",
+      "section": "approvals",
+      "status": "in_review"
+    },
+    {
+      "action": "upsert",
+      "after": {
+        "domains": [
+          "D1"
+        ],
+        "id": "appr-new",
+        "ingredient_name": "프로바이오틱스(고시형, 예제)",
+        "level": "species",
+        "recognition_no": null,
+        "source": "mfds_code",
+        "strain_ids": [
+          "lrh-gg"
+        ],
+        "type": "notified"
+      },
+      "before": null,
+      "entity_key": "appr-new",
+      "fields": [
+        {
+          "after": [
+            "D1"
+          ],
+          "before": null,
+          "field": "domains"
+        },
+        {
+          "after": "appr-new",
+          "before": null,
+          "field": "id"
+        },
+        {
+          "after": "프로바이오틱스(고시형, 예제)",
+          "before": null,
+          "field": "ingredient_name"
+        },
+        {
+          "after": "species",
+          "before": null,
+          "field": "level"
+        },
+        {
+          "after": "mfds_code",
+          "before": null,
+          "field": "source"
+        },
+        {
+          "after": [
+            "lrh-gg"
+          ],
+          "before": null,
+          "field": "strain_ids"
+        },
+        {
+          "after": "notified",
+          "before": null,
+          "field": "type"
+        }
+      ],
+      "kind": "added",
+      "section": "approvals",
+      "status": "draft"
+    },
+    {
+      "action": "delete",
+      "after": null,
+      "before": {
+        "domains": [
+          "D1"
+        ],
+        "id": "appr-notified-lac",
+        "ingredient_name": "프로바이오틱스(고시형, 예제)",
+        "level": "species",
+        "recognition_no": null,
+        "source": "mfds_code",
+        "strain_ids": [
+          "lac-species"
+        ],
+        "type": "notified"
+      },
+      "entity_key": "appr-notified-lac",
+      "fields": [
+        {
+          "after": null,
+          "before": [
+            "D1"
+          ],
+          "field": "domains"
+        },
+        {
+          "after": null,
+          "before": "appr-notified-lac",
+          "field": "id"
+        },
+        {
+          "after": null,
+          "before": "프로바이오틱스(고시형, 예제)",
+          "field": "ingredient_name"
+        },
+        {
+          "after": null,
+          "before": "species",
+          "field": "level"
+        },
+        {
+          "after": null,
+          "before": "mfds_code",
+          "field": "source"
+        },
+        {
+          "after": null,
+          "before": [
+            "lac-species"
+          ],
+          "field": "strain_ids"
+        },
+        {
+          "after": null,
+          "before": "notified",
+          "field": "type"
+        }
+      ],
+      "kind": "removed",
+      "section": "approvals",
+      "status": "draft"
+    }
+  ],
+  "validation_errors": []
+}

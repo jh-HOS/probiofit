@@ -1,0 +1,1420 @@
+{
+  "approvals": [
+    {
+      "domains": [],
+      "id": "ind-2013-11",
+      "level": "ingredient",
+      "recognition_no": "2013-11",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-cjlp133"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D4"
+      ],
+      "id": "ind-2014-5",
+      "level": "ingredient",
+      "recognition_no": "2014-5",
+      "source": "i0040",
+      "strain_ids": [
+        "lga-bnr17"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2017-6",
+      "level": "ingredient",
+      "recognition_no": "2017-6",
+      "source": "i0040",
+      "strain_ids": [
+        "lga-bnr17"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2019-4",
+      "level": "ingredient",
+      "recognition_no": "2019-4",
+      "source": "i0040",
+      "strain_ids": [
+        "lcu-hy7601",
+        "lpl-ky1032"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2021-23",
+      "level": "ingredient",
+      "recognition_no": "2021-23",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-q180"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "ind-2022-16",
+      "level": "ingredient",
+      "recognition_no": "2022-16",
+      "source": "i0040",
+      "strain_ids": [
+        "bco-unique-is-2"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2022-20",
+      "level": "ingredient",
+      "recognition_no": "2022-20",
+      "source": "i0040",
+      "strain_ids": [
+        "wci-jw15"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D2"
+      ],
+      "id": "ind-2022-21",
+      "level": "ingredient",
+      "recognition_no": "2022-21",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-hac01"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2022-32",
+      "level": "ingredient",
+      "recognition_no": "2022-32",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-twk10"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2022-35",
+      "level": "ingredient",
+      "recognition_no": "2022-35",
+      "source": "i0040",
+      "strain_ids": [
+        "wci-jw15"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "ind-2022-45",
+      "level": "ingredient",
+      "recognition_no": "2022-45",
+      "source": "i0040",
+      "strain_ids": [
+        "bco-unique-is-2"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D4"
+      ],
+      "id": "ind-2023-2",
+      "level": "ingredient",
+      "recognition_no": "2023-2",
+      "source": "i0040",
+      "strain_ids": [
+        "bbr-b-3"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "ind-2023-34",
+      "level": "ingredient",
+      "recognition_no": "2023-34",
+      "source": "i0040",
+      "strain_ids": [
+        "bco-snz-1969"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2024-31",
+      "level": "ingredient",
+      "recognition_no": "2024-31",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-pbs067"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2024-5",
+      "level": "ingredient",
+      "recognition_no": "2024-5",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-pbs067"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-15",
+      "level": "ingredient",
+      "recognition_no": "2025-15",
+      "source": "i0040",
+      "strain_ids": [
+        "blo-nk46",
+        "lmu-nk41"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-32",
+      "level": "ingredient",
+      "recognition_no": "2025-32",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-lmt1-48"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-5",
+      "level": "ingredient",
+      "recognition_no": "2025-5",
+      "source": "i0040",
+      "strain_ids": [
+        "lcu-lb-p9"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-55",
+      "level": "ingredient",
+      "recognition_no": "2025-55",
+      "source": "i0040",
+      "strain_ids": [
+        "lsa-lb-p12"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-58",
+      "level": "ingredient",
+      "recognition_no": "2025-58",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-atg-k2"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-6",
+      "level": "ingredient",
+      "recognition_no": "2025-6",
+      "source": "i0040",
+      "strain_ids": [
+        "lcu-lb-p9"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2025-69",
+      "level": "ingredient",
+      "recognition_no": "2025-69",
+      "source": "i0040",
+      "strain_ids": [
+        "lpa-hy7017"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-1",
+      "level": "ingredient",
+      "recognition_no": "2026-1",
+      "source": "i0040",
+      "strain_ids": [
+        "lla-cab701"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-13",
+      "level": "ingredient",
+      "recognition_no": "2026-13",
+      "source": "i0040",
+      "strain_ids": [
+        "lde-ckdb001"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-14",
+      "level": "ingredient",
+      "recognition_no": "2026-14",
+      "source": "i0040",
+      "strain_ids": [
+        "lde-ckdb001"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-19",
+      "level": "ingredient",
+      "recognition_no": "2026-19",
+      "source": "i0040",
+      "strain_ids": [
+        "lpl-q180"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-2",
+      "level": "ingredient",
+      "recognition_no": "2026-2",
+      "source": "i0040",
+      "strain_ids": [
+        "wci-cmu"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-22",
+      "level": "ingredient",
+      "recognition_no": "2026-22",
+      "source": "i0040",
+      "strain_ids": [
+        "lpa-bepc22",
+        "lpl-belp53"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-26",
+      "level": "ingredient",
+      "recognition_no": "2026-26",
+      "source": "i0040",
+      "strain_ids": [
+        "bbi-nk175",
+        "lpl-nk151"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-33",
+      "level": "ingredient",
+      "recognition_no": "2026-33",
+      "source": "i0040",
+      "strain_ids": [
+        "lpa-abf21013"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-5",
+      "level": "ingredient",
+      "recognition_no": "2026-5",
+      "source": "i0040",
+      "strain_ids": [
+        "bco-bc99"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [],
+      "id": "ind-2026-6",
+      "level": "ingredient",
+      "recognition_no": "2026-6",
+      "source": "i0040",
+      "strain_ids": [
+        "wco-wikim51"
+      ],
+      "type": "individual"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-b-animalis-lactis",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-b-animalis-lactis"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-b-bifidum",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-b-bifidum"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-b-breve",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-b-breve"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-b-longum",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-b-longum"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-e-faecalis",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-e-faecalis"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-e-faecium",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-e-faecium"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-acidophilus",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-acidophilus"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-casei",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-casei"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-delbrueckii-bulgaricus",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-delbrueckii-bulgaricus"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-fermentum",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-fermentum"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-gasseri",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-gasseri"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-helveticus",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-helveticus"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-paracasei",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-paracasei"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-plantarum",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-plantarum"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-reuteri",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-reuteri"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-rhamnosus",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-rhamnosus"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-l-salivarius",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-l-salivarius"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-lc-lactis",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-lc-lactis"
+      ],
+      "type": "notified"
+    },
+    {
+      "domains": [
+        "D1"
+      ],
+      "id": "notified-s-thermophilus",
+      "level": "species",
+      "recognition_no": null,
+      "source": "mfds_code",
+      "strain_ids": [
+        "sp-s-thermophilus"
+      ],
+      "type": "notified"
+    }
+  ],
+  "feature_product_match": false,
+  "kb_version": "0.1.0",
+  "published_at": "2026-12-17T20:29:44+09:00",
+  "schema_version": "1",
+  "strains": [
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium bifidum NK175",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "bbi-nk175",
+      "kb_status": "verified",
+      "species": "bifidum",
+      "strain_designation": "NK175",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium breve B-3",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "bbr-b-3",
+      "kb_status": "verified",
+      "species": "breve",
+      "strain_designation": "B-3",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bacillus coagulans BC99",
+      "former_names": [],
+      "genus": "Bacillus",
+      "id": "bco-bc99",
+      "kb_status": "verified",
+      "species": "coagulans",
+      "strain_designation": "BC99",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bacillus coagulans SNZ 1969",
+      "former_names": [],
+      "genus": "Bacillus",
+      "id": "bco-snz-1969",
+      "kb_status": "verified",
+      "species": "coagulans",
+      "strain_designation": "SNZ 1969",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bacillus coagulans Unique IS-2",
+      "former_names": [],
+      "genus": "Bacillus",
+      "id": "bco-unique-is-2",
+      "kb_status": "verified",
+      "species": "coagulans",
+      "strain_designation": "Unique IS-2",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium longum NK46",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "blo-nk46",
+      "kb_status": "verified",
+      "species": "longum",
+      "strain_designation": "NK46",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Latilactobacillus curvatus HY7601",
+      "former_names": [
+        "Lactobacillus curvatus"
+      ],
+      "genus": "Latilactobacillus",
+      "id": "lcu-hy7601",
+      "kb_status": "verified",
+      "species": "curvatus",
+      "strain_designation": "HY7601",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Latilactobacillus curvatus LB-P9",
+      "former_names": [
+        "Lactobacillus curvatus"
+      ],
+      "genus": "Latilactobacillus",
+      "id": "lcu-lb-p9",
+      "kb_status": "verified",
+      "species": "curvatus",
+      "strain_designation": "LB-P9",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus delbrueckii subsp. lactis CKDB001",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "lde-ckdb001",
+      "kb_status": "verified",
+      "species": "delbrueckii",
+      "strain_designation": "CKDB001",
+      "subspecies": "lactis"
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus gasseri BNR17",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "lga-bnr17",
+      "kb_status": "verified",
+      "species": "gasseri",
+      "strain_designation": "BNR17",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactococcus lactis subsp. lactis CAB701",
+      "former_names": [],
+      "genus": "Lactococcus",
+      "id": "lla-cab701",
+      "kb_status": "verified",
+      "species": "lactis",
+      "strain_designation": "CAB701",
+      "subspecies": "lactis"
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Limosilactobacillus mucosae NK41",
+      "former_names": [
+        "Lactobacillus mucosae"
+      ],
+      "genus": "Limosilactobacillus",
+      "id": "lmu-nk41",
+      "kb_status": "verified",
+      "species": "mucosae",
+      "strain_designation": "NK41",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus paracasei subsp. paracasei ABF21013",
+      "former_names": [
+        "Lactobacillus paracasei"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "lpa-abf21013",
+      "kb_status": "verified",
+      "species": "paracasei",
+      "strain_designation": "ABF21013",
+      "subspecies": "paracasei"
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus paracasei BEPC22",
+      "former_names": [
+        "Lactobacillus paracasei"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "lpa-bepc22",
+      "kb_status": "verified",
+      "species": "paracasei",
+      "strain_designation": "BEPC22",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus paracasei HY7017",
+      "former_names": [
+        "Lactobacillus paracasei"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "lpa-hy7017",
+      "kb_status": "verified",
+      "species": "paracasei",
+      "strain_designation": "HY7017",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum ATG-K2",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-atg-k2",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "ATG-K2",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum BELP53",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-belp53",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "BELP53",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum CJLP133",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-cjlp133",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "CJLP133",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum HAC01",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-hac01",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "HAC01",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum KY1032",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-ky1032",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "KY1032",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum LMT1-48",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-lmt1-48",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "LMT1-48",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum NK151",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-nk151",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "NK151",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum PBS067",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-pbs067",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "PBS067",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum Q180",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-q180",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "Q180",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum TWK10",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "lpl-twk10",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": "TWK10",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Latilactobacillus sakei LB-P12",
+      "former_names": [
+        "Lactobacillus sakei"
+      ],
+      "genus": "Latilactobacillus",
+      "id": "lsa-lb-p12",
+      "kb_status": "verified",
+      "species": "sakei",
+      "strain_designation": "LB-P12",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium animalis subsp. lactis",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "sp-b-animalis-lactis",
+      "kb_status": "verified",
+      "species": "animalis",
+      "strain_designation": null,
+      "subspecies": "lactis"
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium bifidum",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "sp-b-bifidum",
+      "kb_status": "verified",
+      "species": "bifidum",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium breve",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "sp-b-breve",
+      "kb_status": "verified",
+      "species": "breve",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Bifidobacterium longum",
+      "former_names": [],
+      "genus": "Bifidobacterium",
+      "id": "sp-b-longum",
+      "kb_status": "verified",
+      "species": "longum",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Enterococcus faecalis",
+      "former_names": [],
+      "genus": "Enterococcus",
+      "id": "sp-e-faecalis",
+      "kb_status": "verified",
+      "species": "faecalis",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Enterococcus faecium",
+      "former_names": [],
+      "genus": "Enterococcus",
+      "id": "sp-e-faecium",
+      "kb_status": "verified",
+      "species": "faecium",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus acidophilus",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "sp-l-acidophilus",
+      "kb_status": "verified",
+      "species": "acidophilus",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus casei",
+      "former_names": [
+        "Lactobacillus casei"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "sp-l-casei",
+      "kb_status": "verified",
+      "species": "casei",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus delbrueckii subsp. bulgaricus",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "sp-l-delbrueckii-bulgaricus",
+      "kb_status": "verified",
+      "species": "delbrueckii",
+      "strain_designation": null,
+      "subspecies": "bulgaricus"
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Limosilactobacillus fermentum",
+      "former_names": [
+        "Lactobacillus fermentum"
+      ],
+      "genus": "Limosilactobacillus",
+      "id": "sp-l-fermentum",
+      "kb_status": "verified",
+      "species": "fermentum",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus gasseri",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "sp-l-gasseri",
+      "kb_status": "verified",
+      "species": "gasseri",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactobacillus helveticus",
+      "former_names": [],
+      "genus": "Lactobacillus",
+      "id": "sp-l-helveticus",
+      "kb_status": "verified",
+      "species": "helveticus",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus paracasei",
+      "former_names": [
+        "Lactobacillus paracasei"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "sp-l-paracasei",
+      "kb_status": "verified",
+      "species": "paracasei",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactiplantibacillus plantarum",
+      "former_names": [
+        "Lactobacillus plantarum"
+      ],
+      "genus": "Lactiplantibacillus",
+      "id": "sp-l-plantarum",
+      "kb_status": "verified",
+      "species": "plantarum",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Limosilactobacillus reuteri",
+      "former_names": [
+        "Lactobacillus reuteri"
+      ],
+      "genus": "Limosilactobacillus",
+      "id": "sp-l-reuteri",
+      "kb_status": "verified",
+      "species": "reuteri",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lacticaseibacillus rhamnosus",
+      "former_names": [
+        "Lactobacillus rhamnosus"
+      ],
+      "genus": "Lacticaseibacillus",
+      "id": "sp-l-rhamnosus",
+      "kb_status": "verified",
+      "species": "rhamnosus",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Ligilactobacillus salivarius",
+      "former_names": [
+        "Lactobacillus salivarius"
+      ],
+      "genus": "Ligilactobacillus",
+      "id": "sp-l-salivarius",
+      "kb_status": "verified",
+      "species": "salivarius",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Lactococcus lactis",
+      "former_names": [],
+      "genus": "Lactococcus",
+      "id": "sp-lc-lactis",
+      "kb_status": "verified",
+      "species": "lactis",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Streptococcus thermophilus",
+      "former_names": [],
+      "genus": "Streptococcus",
+      "id": "sp-s-thermophilus",
+      "kb_status": "verified",
+      "species": "thermophilus",
+      "strain_designation": null,
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Weissella cibaria CMU",
+      "former_names": [],
+      "genus": "Weissella",
+      "id": "wci-cmu",
+      "kb_status": "verified",
+      "species": "cibaria",
+      "strain_designation": "CMU",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Weissella cibaria JW15",
+      "former_names": [],
+      "genus": "Weissella",
+      "id": "wci-jw15",
+      "kb_status": "verified",
+      "species": "cibaria",
+      "strain_designation": "JW15",
+      "subspecies": null
+    },
+    {
+      "contraindication_flags": [],
+      "culture_collection_tokens": [],
+      "display_name": "Weissella confusa WIKIM51",
+      "former_names": [],
+      "genus": "Weissella",
+      "id": "wco-wikim51",
+      "kb_status": "verified",
+      "species": "confusa",
+      "strain_designation": "WIKIM51",
+      "subspecies": null
+    }
+  ],
+  "warnings": [
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-ag",
+      "rule_id": "AG",
+      "text": "이 서비스는 19세 이상 성인을 위한 정보입니다.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-1",
+      "rule_id": "HS-1",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-2",
+      "rule_id": "HS-2",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-3",
+      "rule_id": "HS-3",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-4",
+      "rule_id": "HS-4",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-5",
+      "rule_id": "HS-5",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-preg-notice",
+      "rule_id": "PREG_NOTICE",
+      "text": "식약처 인정은 임신·수유 중 안전성을 확인한 것이 아닙니다. 섭취 전 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-1",
+      "rule_id": "SW-1",
+      "text": "임신·수유 중이면 섭취 전 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-2",
+      "rule_id": "SW-2",
+      "text": "항생제를 복용 중이면 섭취 시점을 약사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-3",
+      "rule_id": "SW-3",
+      "text": "항진균제를 복용 중이면 효모 균주 섭취를 약사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-4",
+      "rule_id": "SW-4",
+      "text": "복용 중인 약을 임의로 바꾸거나 중단하지 마세요. 의사·약사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-5",
+      "rule_id": "SW-5",
+      "text": "최근 큰 수술을 받았다면 의료진과 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-17",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-sw-6",
+      "rule_id": "SW-6",
+      "text": "제품의 원재료 표시를 확인하세요.",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "banner": {
+    "citation": {
+      "attribution": "ProBio Fit 팀 작성.",
+      "checked_at": "2026-12-09",
+      "title": "ProBio Fit 팀 정책: 상담 권고",
+      "type": "team_policy",
+      "url": null
+    },
+    "id": "w-sw-1",
+    "rule_id": "SW-1",
+    "text": "임신·수유 중이면 섭취 전 의사와 상담하세요.",
+    "version": 1
+  },
+  "card_notice": {
+    "citation": {
+      "attribution": "ProBio Fit 팀 작성.",
+      "checked_at": "2026-12-09",
+      "title": "ProBio Fit 팀 정책: 상담 권고",
+      "type": "team_policy",
+      "url": null
+    },
+    "id": "w-preg-notice",
+    "rule_id": "PREG_NOTICE",
+    "text": "식약처 인정은 임신·수유 중 안전성을 확인한 것이 아닙니다. 섭취 전 의사와 상담하세요.",
+    "version": 1
+  },
+  "cards": [
+    {
+      "approval_ids": [
+        "appr-notified-lrh"
+      ],
+      "display_name": "Lacticaseibacillus rhamnosus GG (ATCC 53103) [골든 테스트용 가상 근거]",
+      "domain": "D1",
+      "level": "strain",
+      "strain_id": "lrh-gg"
+    },
+    {
+      "approval_ids": [
+        "appr-ind-299v"
+      ],
+      "display_name": "Lactiplantibacillus plantarum 299v (DSM 9843) [골든 테스트용 가상 근거]",
+      "domain": "D1",
+      "level": "strain",
+      "strain_id": "lpl-299v"
+    },
+    {
+      "approval_ids": [
+        "appr-notified-lac"
+      ],
+      "display_name": "Lactobacillus acidophilus (종 수준 인정) [골든 테스트용 가상 근거]",
+      "domain": "D1",
+      "level": "species",
+      "strain_id": "lac-species"
+    }
+  ],
+  "empty": false,
+  "empty_reason": null,
+  "kb_version": "0.0.1",
+  "products": [],
+  "rules": [
+    "SW-1"
+  ],
+  "sections": [
+    {
+      "cards": [
+        {
+          "approval_ids": [
+            "appr-notified-lrh"
+          ],
+          "display_name": "Lacticaseibacillus rhamnosus GG (ATCC 53103) [골든 테스트용 가상 근거]",
+          "domain": "D1",
+          "level": "strain",
+          "strain_id": "lrh-gg"
+        },
+        {
+          "approval_ids": [
+            "appr-ind-299v"
+          ],
+          "display_name": "Lactiplantibacillus plantarum 299v (DSM 9843) [골든 테스트용 가상 근거]",
+          "domain": "D1",
+          "level": "strain",
+          "strain_id": "lpl-299v"
+        },
+        {
+          "approval_ids": [
+            "appr-notified-lac"
+          ],
+          "display_name": "Lactobacillus acidophilus (종 수준 인정) [골든 테스트용 가상 근거]",
+          "domain": "D1",
+          "level": "species",
+          "strain_id": "lac-species"
+        }
+      ],
+      "domain": "D1",
+      "excluded": []
+    }
+  ],
+  "status": "ok",
+  "warnings": []
+}

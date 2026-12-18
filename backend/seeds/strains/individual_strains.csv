@@ -1,0 +1,30 @@
+id,genus,species,subspecies,strain_designation,former_names,recognition_nos
+bco-unique-is-2,Bacillus,coagulans,,Unique IS-2,,2022-16|2022-45
+bco-snz-1969,Bacillus,coagulans,,SNZ 1969,,2023-34
+bco-bc99,Bacillus,coagulans,,BC99,,2026-5
+lpl-hac01,Lactiplantibacillus,plantarum,,HAC01,Lactobacillus plantarum,2022-21
+lpl-cjlp133,Lactiplantibacillus,plantarum,,CJLP133,Lactobacillus plantarum,2013-11
+lpl-ky1032,Lactiplantibacillus,plantarum,,KY1032,Lactobacillus plantarum,2019-4
+lpl-q180,Lactiplantibacillus,plantarum,,Q180,Lactobacillus plantarum,2021-23|2026-19
+lpl-twk10,Lactiplantibacillus,plantarum,,TWK10,Lactobacillus plantarum,2022-32
+lpl-pbs067,Lactiplantibacillus,plantarum,,PBS067,Lactobacillus plantarum,2024-31|2024-5
+lpl-lmt1-48,Lactiplantibacillus,plantarum,,LMT1-48,Lactobacillus plantarum,2025-32
+lpl-atg-k2,Lactiplantibacillus,plantarum,,ATG-K2,Lactobacillus plantarum,2025-58
+lpl-belp53,Lactiplantibacillus,plantarum,,BELP53,Lactobacillus plantarum,2026-22
+lpl-nk151,Lactiplantibacillus,plantarum,,NK151,Lactobacillus plantarum,2026-26
+lga-bnr17,Lactobacillus,gasseri,,BNR17,,2014-5|2017-6
+lde-ckdb001,Lactobacillus,delbrueckii,lactis,CKDB001,,2026-13|2026-14
+lcu-hy7601,Latilactobacillus,curvatus,,HY7601,Lactobacillus curvatus,2019-4
+lcu-lb-p9,Latilactobacillus,curvatus,,LB-P9,Lactobacillus curvatus,2025-5|2025-6
+lsa-lb-p12,Latilactobacillus,sakei,,LB-P12,Lactobacillus sakei,2025-55
+lpa-hy7017,Lacticaseibacillus,paracasei,,HY7017,Lactobacillus paracasei,2025-69
+lpa-bepc22,Lacticaseibacillus,paracasei,,BEPC22,Lactobacillus paracasei,2026-22
+lpa-abf21013,Lacticaseibacillus,paracasei,paracasei,ABF21013,Lactobacillus paracasei,2026-33
+lmu-nk41,Limosilactobacillus,mucosae,,NK41,Lactobacillus mucosae,2025-15
+lla-cab701,Lactococcus,lactis,lactis,CAB701,,2026-1
+wci-jw15,Weissella,cibaria,,JW15,,2022-20|2022-35
+wci-cmu,Weissella,cibaria,,CMU,,2026-2
+wco-wikim51,Weissella,confusa,,WIKIM51,,2026-6
+bbr-b-3,Bifidobacterium,breve,,B-3,,2023-2
+blo-nk46,Bifidobacterium,longum,,NK46,,2025-15
+bbi-nk175,Bifidobacterium,bifidum,,NK175,,2026-26

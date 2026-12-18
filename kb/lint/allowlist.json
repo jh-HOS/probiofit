@@ -1,0 +1,23 @@
+{
+  "$comment": "금칙어 lint 허용 예외(PRD §6.1). 문자열 UTF-8 그대로의 sha256과 KB 경로(예: approvals[].function_text_raw)가 모두 일치할 때만 통과. kind: approval_raw(approvals[] 인정 원문), disclaimer(고정 면책). 제품 섹션은 예외 불가. 추가는 PR 리뷰(R1 카피 검토)로만. 해시는 copy_lint 위반 메시지에 나온다.",
+  "entries": [
+    {
+      "sha256": "6ecc60cbc1a6ed3c12f8fd608393a004637b2de4e5c666e0f8c85db74ce152e6",
+      "path": "approvals[].function_text_raw",
+      "kind": "approval_raw",
+      "note": "식약처 개별인정 2014-5 기능성 원문(I-0040): 체지방 감소에 도움을 줄 수 있음(생리활성기능 2등급)"
+    },
+    {
+      "sha256": "1f80570492d284e1b5debb07dec6942a29f0c3e533a700a8357d8a6606ae3366",
+      "path": "approvals[].function_text_raw",
+      "kind": "approval_raw",
+      "note": "식약처 개별인정 2022-21 기능성 원문(I-0040): 식후 혈당 상승 억제에 도움을 줄 수 있음"
+    },
+    {
+      "sha256": "119707a9c152fd10622f3bd72b21f2238861d242d0f090d5b76017af4a08de4b",
+      "path": "approvals[].function_text_raw",
+      "kind": "approval_raw",
+      "note": "식약처 개별인정 2023-2 기능성 원문(I-0040): 체지방 감소에 도움을 줄 수 있음"
+    }
+  ]
+}

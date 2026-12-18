@@ -1,0 +1,65 @@
+[
+  { "id": "age", "text": "나이", "order": 10 },
+  { "id": "sex", "text": "성별", "order": 20 },
+  { "id": "pregnancy", "text": "임신·수유", "order": 30 },
+  { "id": "domains", "text": "관심 영역(1개 이상, 추천 기준)", "order": 40 },
+  {
+    "id": "diagnoses",
+    "text": "진단받은 질환(주의 안내에만 쓰고 추천 기준이 아님)",
+    "order": 60
+  },
+  { "id": "diet", "text": "섭취 식단(해당하면)", "order": 50 },
+  { "id": "medications", "text": "복용 중인 약", "order": 70 },
+  { "id": "recent_surgery", "text": "최근 대수술", "order": 75 },
+  { "id": "safety", "text": "안전성 체크", "order": 80 },
+  { "id": "safety.note", "text": "해당할 경우 현재 서비스 이용 불가" },
+  { "id": "sex.female", "text": "여", "order": 10 },
+  { "id": "sex.male", "text": "남", "order": 20 },
+  { "id": "sex.undisclosed", "text": "응답 안 함", "order": 30 },
+  { "id": "pregnancy.pregnant", "text": "임신 중", "order": 10 },
+  { "id": "pregnancy.lactating", "text": "수유 중", "order": 20 },
+  { "id": "pregnancy.none", "text": "해당 없음", "order": 30 },
+  { "id": "domains.D1", "text": "장 불편감-배변", "order": 10 },
+  { "id": "domains.D2", "text": "혈당 관심", "order": 20 },
+  { "id": "domains.D3", "text": "콜레스테롤 관심", "order": 30 },
+  { "id": "domains.D4", "text": "체지방 관심", "order": 40 },
+  { "id": "diagnoses.diabetes", "text": "당뇨", "order": 10 },
+  { "id": "diagnoses.dyslipidemia", "text": "고지혈증", "order": 20 },
+  { "id": "diagnoses.obesity", "text": "비만", "order": 30 },
+  { "id": "diagnoses.none", "text": "없음", "order": 40 },
+  { "id": "diet.general", "text": "일반식", "order": 10 },
+  { "id": "diet.vegan", "text": "채식(비건)", "order": 20 },
+  { "id": "diet.lactose_sensitive", "text": "유당 민감", "order": 30 },
+  { "id": "diet.dairy_allergy", "text": "유제품 알레르기", "order": 40 },
+  {
+    "id": "medications.antibiotic",
+    "text": "항생제(현재·최근 2주)",
+    "order": 10
+  },
+  {
+    "id": "medications.immunosuppressant",
+    "text": "면역억제제·항암제·고용량 스테로이드",
+    "order": 20
+  },
+  { "id": "medications.antifungal", "text": "항진균제", "order": 30 },
+  { "id": "medications.glucose_lowering", "text": "혈당강하제", "order": 40 },
+  { "id": "medications.lipid_lowering", "text": "지질저하제", "order": 50 },
+  { "id": "medications.other", "text": "기타", "order": 60 },
+  { "id": "medications.none", "text": "없음", "order": 70 },
+  { "id": "safety.immunocompromised", "text": "면역저하 상태", "order": 10 },
+  { "id": "safety.central_line", "text": "중심정맥관", "order": 20 },
+  {
+    "id": "safety.hospitalized_or_acute",
+    "text": "입원 중·중증 급성 질환",
+    "order": 30
+  },
+  { "id": "safety.short_bowel", "text": "단장증후군", "order": 40 },
+  { "id": "safety.heart_valve", "text": "심장판막 질환·인공판막", "order": 50 },
+  { "id": "answer.yes", "text": "예", "order": 10 },
+  { "id": "answer.no", "text": "아니오", "order": 20 },
+  {
+    "id": "empty.no_qualified",
+    "text": "선택하신 관심 영역에서 기준을 충족한 균주가 현재 지식베이스에 없습니다"
+  },
+  { "id": "card.detail", "text": "근거 자세히 보기", "expanded": false }
+]

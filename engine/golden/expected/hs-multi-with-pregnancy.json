@@ -1,0 +1,37 @@
+{
+  "cards": [],
+  "products": [],
+  "rules": [
+    "HS-2",
+    "HS-5"
+  ],
+  "status": "hard_stop",
+  "warnings": [
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-09",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-2",
+      "rule_id": "HS-2",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    },
+    {
+      "citation": {
+        "attribution": "ProBio Fit 팀 작성.",
+        "checked_at": "2026-12-09",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "type": "team_policy",
+        "url": null
+      },
+      "id": "w-hs-5",
+      "rule_id": "HS-5",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PBF-D16 Screening decision",
+  "description": "One record per (search_query_hash, pmid).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["search_query_hash", "pmid", "title", "decision", "reason"],
+  "properties": {
+    "search_query_hash": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "pmid": { "type": "string", "pattern": "^[1-9][0-9]*(?![\\s\\S])" },
+    "title": { "type": "string", "minLength": 1 },
+    "decision": { "enum": ["include", "exclude"] },
+    "reason": { "type": "string", "minLength": 1 }
+  }
+}

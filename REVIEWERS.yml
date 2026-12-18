@@ -1,0 +1,66 @@
+# 발행 승인 규칙(PRD §4.2 AR-S3, E3). 발행 스크립트(probiofit_backend.approval_check)가
+# 기준 커밋(직전 발행)부터 발행할 커밋까지 main에 머지된 PR마다 "최종 커밋"에 아래 규칙을 만족하는 승인이 있는지 gh로 확인한다.
+# - 이 파일은 머지 직전 main(X^1)의 판을 쓴다(이 파일을 바꾸는 PR도 바꾸기 전 규칙으로 검사).
+# - 경로는 대소문자 무시. 변경 파일마다 위에서부터 처음 맞는 규칙 하나가 적용된다. 맞는 규칙이 없으면 발행 차단.
+#
+# OQ-38(12-15 사용자 결정): 사람 검수자 대신 **에이전트 검토 리포트**로 승인한다(agent_review: true).
+# 에이전트가 PR 최종 커밋을 검토한 뒤 people.agent 계정으로 코멘트 리뷰를 단다:
+#   첫 줄 `/agent-review APPROVE`, 그 아래 검토 리포트(규칙 종류, 확인한 것, 남은 위험).
+# 게시 계정이 PR 작성자와 같아도 된다. 사람 확인은 없으며 이 위험은 사용자가 수용했다.
+# 근거 KB(evidence)도 같은 리포트로 승인한다(서로 다른 2명 요구 폐지).
+version: 1
+agent_review: true
+
+people:
+  agent: [jh-HOS] # 에이전트 검토 리포트를 게시하는 GitHub 계정
+
+rules:
+  # 상태 파일·발행 설정
+  - kind: publish_config
+    paths:
+      - REVIEWERS.yml
+      - web/public/status.json
+      - kb/lint/**
+      - kb/schema/**
+      - .github/**
+      - web/scripts/build-channels.mjs
+      - web/scripts/channels.mjs
+      - web/scripts/bundle-lint.mjs
+      - web/scripts/prepare-kb.mjs
+      - web/scripts/check-export.mjs
+      - web/scripts/copy-lint.mjs
+      - backend/src/probiofit_backend/kb_validate.py
+      - backend/src/probiofit_backend/copy_lint.py
+      - package.json
+      - package-lock.json
+      - "*/package.json"
+      - pyproject.toml
+      - backend/pyproject.toml
+      - uv.lock
+      - backend/src/probiofit_backend/approval_check.py
+      - backend/src/probiofit_backend/reviewers.py
+      - backend/src/probiofit_backend/publish_*.py
+    require:
+      - any_of: [agent]
+  # 근거 등급·안전 문구(발행본 KB와 그 변경 묶음)
+  - kind: evidence
+    paths:
+      - kb/published/**
+      - kb/changes/**
+    require:
+      - any_of: [agent]
+  # 앱·엔진 코드
+  - kind: app_code
+    paths:
+      - web/**
+      - engine/**
+      - mobile/**
+      - admin/**
+    require:
+      - any_of: [agent]
+  # 그 밖(백엔드·문서 등)
+  - kind: other
+    paths:
+      - "**"
+    require:
+      - any_of: [agent]

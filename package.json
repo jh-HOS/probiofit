@@ -1,0 +1,21 @@
+{
+  "name": "probiofit",
+  "private": true,
+  "workspaces": [
+    "engine",
+    "web",
+    "admin"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm test --workspaces"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10"
+  }
+}

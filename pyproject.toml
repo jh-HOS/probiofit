@@ -1,0 +1,35 @@
+[project]
+name = "probiofit-workspace"
+version = "0.0.0"
+requires-python = ">=3.11"
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["backend", "eval"]
+
+[tool.uv.sources]
+probiofit-backend = { workspace = true }
+probiofit-eval = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "probiofit-backend",
+    "probiofit-eval",
+    "pytest>=8",
+    "ruff>=0.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".omc", "docs", "선택되지 않음"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "eval/tests"]
+addopts = "-q --import-mode=importlib"

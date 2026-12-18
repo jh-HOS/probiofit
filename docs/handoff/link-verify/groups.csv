@@ -1,0 +1,688 @@
+source,strain_id,decision,rule,matched,count,examples
+C003_species,bbi-nk175,approve,L2-SPECIES,B. bifidum,1,200400200071517
+C003_species,bbi-nk175,approve,L2-SPECIES,BIFIDOBACTERIUM BIFIDUM,31,200400170171055 20040017017126 20040017017127
+C003_species,bbi-nk175,approve,L2-SPECIES,Bifidobacterium bifidum,910,20040015070116 20040015070142 20040015070161
+C003_species,bbi-nk175,approve,L2-SPECIES,Bifidobacteriumbifidum,161,20040015070125 20040015070130 20040015070151
+C003_species,bbr-b-3,approve,L2-SPECIES,B. breve,1,200400200071517
+C003_species,bbr-b-3,approve,L2-SPECIES,B.breve,2,20040020020102 20040020020208
+C003_species,bbr-b-3,approve,L2-SPECIES,BIFIDOBACTERIUM BREVE,16,200400170171055 200400170171065 20040017017202
+C003_species,bbr-b-3,approve,L2-SPECIES,Bifidobacterium breve,700,20040015094177 20040015102191 2004001510440
+C003_species,bbr-b-3,approve,L2-SPECIES,Bifidobacteriumbreve,69,20040015070275 20040015070276 20040017014174
+C003_species,bco-bc99,approve,L2-SPECIES,Bacillus coagulans,558,200400150832414 20040015102176 20040015104199
+C003_species,bco-snz-1969,approve,L2-SPECIES,Bacillus coagulans,558,200400150832414 20040015102176 20040015104199
+C003_species,bco-unique-is-2,approve,L2-SPECIES,Bacillus coagulans,558,200400150832414 20040015102176 20040015104199
+C003_species,blo-nk46,approve,L2-SPECIES,B. Longum,2,20040020046431 20040020046442
+C003_species,blo-nk46,approve,L2-SPECIES,B. longum,5,200400200071517 20040020046445 20040020046447
+C003_species,blo-nk46,approve,L2-SPECIES,B.LONGUM,1,20040020034100
+C003_species,blo-nk46,approve,L2-SPECIES,B.longum,5,20040020001133 20040020001184 20040020020102
+C003_species,blo-nk46,approve,L2-SPECIES,BIFIDOBACTERIUM LONGUM,39,200400170171055 200400170171065 20040017017112
+C003_species,blo-nk46,approve,L2-SPECIES,Bifidobacterium longum,1278,20040015070142 20040015070161 20040015070212
+C003_species,blo-nk46,approve,L2-SPECIES,Bifidobacteriumlongum,69,20040015070125 20040015070130 20040015070151
+C003_species,lcu-hy7601,approve,L2-SPECIES,Lactobacillus curvatus,1,2009001504756
+C003_species,lcu-hy7601,approve,L2-SPECIES,Latilactobacillus curvatus,2,2009001504757 2024002809590
+C003_species,lcu-lb-p9,approve,L2-SPECIES,Lactobacillus curvatus,1,2009001504756
+C003_species,lcu-lb-p9,approve,L2-SPECIES,Latilactobacillus curvatus,2,2009001504757 2024002809590
+C003_species,lga-bnr17,approve,L2-SPECIES,L. gasseri,1,200400200071517
+C003_species,lga-bnr17,approve,L2-SPECIES,Lactobacillus gasseri,403,20040015070281 20040015070359 20040015070447
+C003_species,lga-bnr17,approve,L2-SPECIES,Lactobacillusgasseri,24,20040017014472 20040017014517 20040017014520
+C003_species,lla-cab701,approve,L2-SPECIES,Lactococcus lactis subsp. lactis,8,200400170061300 20110020099226 2012001507965
+C003_species,lpa-abf21013,approve,L2-SPECIES,L. paracasei,1,200400200071517
+C003_species,lpa-abf21013,approve,L2-SPECIES,LACTOBACILLUS PARACASEI,5,200400170171055 20040017017617 20040017017683
+C003_species,lpa-abf21013,approve,L2-SPECIES,Lactobacillus paracasei,31,2004001510440 20040015107631 20040015110921
+C003_species,lpa-bepc22,approve,L2-SPECIES,L. paracasei,1,200400200071517
+C003_species,lpa-bepc22,approve,L2-SPECIES,LACTOBACILLUS PARACASEI,5,200400170171055 20040017017617 20040017017683
+C003_species,lpa-bepc22,approve,L2-SPECIES,Lacticaseibacillus paracasei,525,20040015070293 20040015070301 20040015070355
+C003_species,lpa-bepc22,approve,L2-SPECIES,Lactobacillus paracasei,28,2004001510440 20040015107631 20040015110921
+C003_species,lpa-hy7017,approve,L2-SPECIES,L. paracasei,1,200400200071517
+C003_species,lpa-hy7017,approve,L2-SPECIES,LACTOBACILLUS PARACASEI,5,200400170171055 20040017017617 20040017017683
+C003_species,lpa-hy7017,approve,L2-SPECIES,Lacticaseibacillus paracasei,525,20040015070293 20040015070301 20040015070355
+C003_species,lpa-hy7017,approve,L2-SPECIES,Lactobacillus paracasei,28,2004001510440 20040015107631 20040015110921
+C003_species,lpl-atg-k2,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-atg-k2,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-atg-k2,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-atg-k2,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-atg-k2,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-atg-k2,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-belp53,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-belp53,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-belp53,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-belp53,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-belp53,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-belp53,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-cjlp133,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-cjlp133,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-cjlp133,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-cjlp133,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-cjlp133,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-cjlp133,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-hac01,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-hac01,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-hac01,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-hac01,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-hac01,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-hac01,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-ky1032,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-ky1032,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-ky1032,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-ky1032,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-ky1032,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-ky1032,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-lmt1-48,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-nk151,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-nk151,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-nk151,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-nk151,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-nk151,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-nk151,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-pbs067,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-pbs067,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-pbs067,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-pbs067,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-pbs067,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-pbs067,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-q180,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-q180,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-q180,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-q180,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-q180,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-q180,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lpl-twk10,approve,L2-SPECIES,L. plantarum,2,200400200071517 20040020046431
+C003_species,lpl-twk10,approve,L2-SPECIES,L.plantarum,2,20040020020102 20040020020208
+C003_species,lpl-twk10,approve,L2-SPECIES,LACTOBACILLUS  PLANTARUM,1,20040017017697
+C003_species,lpl-twk10,approve,L2-SPECIES,LACTOBACILLUS PLANTARUM,26,20040017017112 20040017017155 20040017017253
+C003_species,lpl-twk10,approve,L2-SPECIES,Lactiplantibacillus plantarum,2101,20040015070262 20040015070276 20040015070309
+C003_species,lpl-twk10,approve,L2-SPECIES,Lactobacillus plantarum,220,2004001508150 2004001508165 2004001508166
+C003_species,lsa-lb-p12,approve,L2-SPECIES,Lactobacillus sakei,18,20040020001272 2005002000540 2015001001852
+C003_species,lsa-lb-p12,approve,L2-SPECIES,Latilactobacillus sakei,6,200400200081472 200400200082192 200400200082194
+C003_species,wci-cmu,approve,L2-SPECIES,Weissella cibaria,13,200400151101282 2009001504756 2009001504757
+C003_species,wci-jw15,approve,L2-SPECIES,Weissella cibaria,13,200400151101282 2009001504756 2009001504757
+C003_species,wco-wikim51,approve,L2-SPECIES,Weissella confusa,1,20180012174260
+C003_token,bbi-nk175,approve,L1-TOKEN+REC,Bifidobacterium bifidum NK175,1,202600044831
+C003_token,bbr-b-3,approve,L1-TOKEN+REC,Bifidobacterium breve B-3,35,200400170061672 200400170061673 200400170061679
+C003_token,bco-snz-1969,approve,L1-TOKEN+REC,Bacillus coagulans SNZ 1969,22,200400150832001 200400150832004 200400150832009
+C003_token,blo-nk46,approve,L1-TOKEN+REC,B. longum NK46,4,200400200062161 20140017002602 20140017002657
+C003_token,lcu-hy7601,approve,L1-TOKEN+REC,L. curvatus HY7601,38,200400150832478 2004001601264 200400170061669
+C003_token,lcu-lb-p9,approve,L1-TOKEN+REC,Latilactobacillus curvatus LB-P9,11,200400170211893 20040017067114 20100016005453
+C003_token,lde-ckdb001,approve,L1-TOKEN+REC,Lactobacillus delbrueckii subsp. lactis CKDB001,3,20160006007143 20160006007145 20160006007149
+C003_token,lga-bnr17,approve,L1-TOKEN+REC,Lactobacillus gasseri BNR17,27,200400200061306 200400200061307 200400200061397
+C003_token,lla-cab701,approve,L1-TOKEN+REC,Lactococcus lactis subsp. lactis CAB701,3,20180012056128 20240028095503 20240028095505
+C003_token,lmu-nk41,approve,L1-TOKEN+REC,L. mucosae NK41,4,200400200062161 20140017002602 20140017002657
+C003_token,lpa-bepc22,approve,L1-TOKEN+REC,Lacticaseibacillus paracasei BEPC22,2,200700170353367 20100016005464
+C003_token,lpa-hy7017,approve,L1-TOKEN+REC,Lacticaseibacillus paracasei HY7017,6,2009002004740 2014001710746 2014001710747
+C003_token,lpl-atg-k2,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum ATG-K2,5,200700170353161 200700170353185 200700170353238
+C003_token,lpl-belp53,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum BELP53,2,200700170353367 20100016005464
+C003_token,lpl-cjlp133,approve,L1-TOKEN+REC,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+C003_token,lpl-hac01,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum HAC01,16,200700170352294 200700170352303 200700170352710
+C003_token,lpl-ky1032,approve,L1-TOKEN+REC,L. plantarum KY1032,38,200400150832478 2004001601264 200400170061669
+C003_token,lpl-lmt1-48,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum LMT1-48,3,200700170353074 2019001431761 2019001431768
+C003_token,lpl-nk151,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum NK151,1,202600044831
+C003_token,lpl-q180,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+C003_token,lpl-twk10,approve,L1-TOKEN+REC,Lactiplantibacillus plantarum TWK10,13,200700170352416 200700170352520 200700170352530
+C003_token,lpl-twk10,approve,L1-TOKEN+REC,Lactobacillus plantarum TWK10,6,200700170352383 200700170352385 200700170352412
+C003_token,lsa-lb-p12,approve,L1-TOKEN+REC,Latilactobacillus sakei LB-P12,3,20172880193536 20180012174547 20240028095482
+C003_token,wci-cmu,approve,L1-TOKEN+REC,Weissella cibaria CMU,4,200400200024056 200400200024140 200400200024141
+C003_token,wci-jw15,approve,L1-TOKEN+REC,Weissella cibaria JW15,6,2017278201631 2017278201634 20190016403142
+C003_token,wco-wikim51,approve,L1-TOKEN+REC,Weissella confusa WIKIM51,4,20180012174541 20240028095483 20240028095485
+trgm_candidate,bbi-nk175,approve,TRGM-SPECIES,Bifidobacterium bifidum,3,20040015070183 2004001516265 200400200061051
+trgm_candidate,bbi-nk175,approve,TRGM-SPECIES,Bifidobacterium longum Bifidobacterium bifidum의 생균으로서10,2,2004001710680 2004001710681
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-REC,Bifidobacterium breve B-3 프로바이오틱스,35,200400170061672 200400170061673 200400170061679
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,<Bifidobacterrium longum 1,1,20040015083463
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTEIUM LONGUM의 생균으로 50,1,20040017017253
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM BREVE의 생균으로 100,5,20040017017202 20040017017548 20040017017560
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM BREVE의 생균으로 50,3,200400170171065 20040017017497 20040017017713
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM INFANTIS의 생균으로 100,3,20040017017112 20040017017200 20040017017637
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM LACTIS의 생균으로 100,14,20040017017487 20040017017518 20040017017608
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM LONGUM의 생균으로 100,8,20040017017385 20040017017419 20040017017618
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,BIFIDOBACTERIUM LONGUM의 생균으로 50,6,20040017017114 20040017017155 20040017017201
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis,2,20040015107942 200400200061076
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis spp. Lactis BB-12 3.0 x 100,1,2009001702314
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis spp. lactis,6,20040015110295 20040020001255 20040020006809
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis spp. lactis 14.8%,3,20040015110483 20040015110525 20040015110527
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis spp. lactis분말,29,200400170171038 20040017017734 20040017017735
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis spp.lactis 30%,1,2004001602085
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis ssp,1,20040020006951
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis ssp lactis분말,22,200400151071211 200400170171005 200400170171123
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis ssp. lactis,901,20040015070191 20040015070422 20040015070439
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis ssp. lactis동결건조,1,2009001504736
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium animalis ssp. lactis분말,4,20040017017880 20040017017904 20040017017908
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium breve,163,20040015102191 2004001510440 20040015110936
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium breve 1×10의10승 이상,1,2004002003916
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium breve분말,8,20040015107402 20040017017740 20040017017760
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium infantis,23,2004001507079 200400151071147 200400151101100
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium infantis동결건조,1,2009001504737
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium infantis분말,3,20040017017789 20040017017891 20040017017914
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium lactis,17,20040015107668 20040015107812 20040015110785
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum,397,20040015070360 20040015070388 20040015070423
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 0.5,1,20120019007116
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 0.5%,1,20120019007107
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 1,1,20040020046333
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 10,6,20040020020240 20040020020278 20040020020280
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 1000,4,20040017106106 20040017106162 20040017106167
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 100억 이상,3,2004001704921 2004001704923 2004001704935
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 1x10,2,20040015107557 20040015107605
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 1×10,4,20040015107383 20040015107459 20040015107472
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 2%,1,20040016020110
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 200,1,2004001701333
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 3%,1,20040020046456
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 3.4%,1,2004001602090
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 4%,2,2004001704664 2009001504717
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 5%,1,2004001704665
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 5.67%,1,2004001704662
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum 5×10의9승,1,2004002003925
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum동결건조,4,2009001504725 2009001504727 2009001504729
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum분말,19,20040017017736 20040017017739 20040017017741
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum의 생균으로 50,3,20040017017313 20040017017435 20040017017514
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum의 생균으로 5×1010개,2,20040020006637 20040020006865
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium longum의 생균으로 5×10^10개,1,20040020006923
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterium. longum10,1,2004002002015
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,Bifidobacterrium longum 1,1,2004001510083
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-SPECIES,비피도박테리움롱굼 비피더스균 Bifidobacterium longum의 생균으로 5×10^10개,1,20040020006901
+trgm_candidate,bbi-nk175,reject,TRGM-OTHER-STRAIN,bifidobacterium bifidum BGN4,1,2008001505831
+trgm_candidate,bbi-nk175,review,TRGM-TYPO,BIDIDOBACTERIUM BIFIDUM의 생균으로 100,1,20040017017729
+trgm_candidate,bbi-nk175,review,TRGM-UNPARSED,Bifidobacterium,1,20040020020321
+trgm_candidate,bbr-b-3,approve,TRGM-SPECIES,B.breve로서109 1.5  %,1,2004002002097
+trgm_candidate,bbr-b-3,approve,TRGM-SPECIES,B.breve로서10^9 1.5%,2,20040020020103 20040020020131
+trgm_candidate,bbr-b-3,approve,TRGM-SPECIES,Bifidobacterium breve,1,200400200061051
+trgm_candidate,bbr-b-3,reject,TRGM-NONLIVE,B. breve IDCC 4401 열처리배양건조물,2,20140017002213 20140017002696
+trgm_candidate,bbr-b-3,reject,TRGM-NONLIVE,B.breve IDCC 4401,3,20140017002616 20140017002664 20140017002693
+trgm_candidate,bco-bc99,approve,TRGM-SPECIES,Bacillus coagulans,2,200400200061051 2012001700225
+trgm_candidate,bco-bc99,approve,TRGM-SPECIES,Bacillus coagulans 1×10^10CFU,1,20040020006951
+trgm_candidate,bco-bc99,reject,TRGM-SAME-SPECIES-L1,Bacillus coagulans SNZ 1969 프로바이오틱스,22,200400150832001 200400150832004 200400150832009
+trgm_candidate,bco-snz-1969,approve,TRGM-SPECIES,Bacillus coagulans,2,200400200061051 2012001700225
+trgm_candidate,bco-snz-1969,approve,TRGM-SPECIES,Bacillus coagulans 1×10^10CFU,1,20040020006951
+trgm_candidate,bco-unique-is-2,approve,TRGM-SPECIES,Bacillus coagulans,2,200400200061051 2012001700225
+trgm_candidate,bco-unique-is-2,approve,TRGM-SPECIES,Bacillus coagulans 1×10^10CFU,1,20040020006951
+trgm_candidate,bco-unique-is-2,reject,TRGM-SAME-SPECIES-L1,Bacillus coagulans SNZ 1969 프로바이오틱스,22,200400150832001 200400150832004 200400150832009
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,B. Longum 3%,2,20040020046440 20040020046448
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,B. longum 3%,3,20040020046457 20040020046465 20040020046467
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,B.longum으로서109 1.5%,1,2004002002097
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,B.longum으로서10^9,1,20040020020117
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,B.longum으로서10^9 1.5%,2,20040020020103 20040020020131
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium          longum,1,2004001516265
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium longum,4,2004001903935 200400200061051 20040020028323
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium longum 1000,3,20040017106106 20040017106162 20040017106167
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium longum 1×10,1,20040015107510
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium longum 2%,1,20040016020110
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium longum Bifidobacterium bifidum의 생균으로서10,2,2004001710680 2004001710681
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,Bifidobacterium. longum10,1,2004002002015
+trgm_candidate,blo-nk46,approve,TRGM-SPECIES,비피도박테리움롱굼 비피더스균 Bifidobacterium longum의 생균으로 5×10^10개,1,20040020006901
+trgm_candidate,blo-nk46,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,6,20180012174163 20180012174164 20180012174208
+trgm_candidate,blo-nk46,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,blo-nk46,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,blo-nk46,reject,TRGM-OTHER-STRAIN,Bifidobacterium longum,1,20040020016600
+trgm_candidate,blo-nk46,reject,TRGM-OTHER-SUBSP,Bifidobacterium longum spp. infantis 1×10^11CFU,1,20040020006951
+trgm_candidate,blo-nk46,review,TRGM-TYPO,<Bifidobacterrium longum 1,1,20040015083463
+trgm_candidate,blo-nk46,review,TRGM-TYPO,BIDIDOBACTERIUM LONGUM의 생균으로 100,1,20040017017731
+trgm_candidate,blo-nk46,review,TRGM-TYPO,BIFIDOBACTEIUM LONGUM의 생균으로 50,1,20040017017253
+trgm_candidate,blo-nk46,review,TRGM-TYPO,Bifidobacteriuim longum의 생균으로 50,1,20040017017122
+trgm_candidate,blo-nk46,review,TRGM-TYPO,Bifidobacterrium longum 1,1,2004001510083
+trgm_candidate,lcu-hy7601,reject,TRGM-SAME-SPECIES-L1,Latilactobacillus curvatus LB-P9 프로바이오틱스,11,200400170211893 20040017067114 20100016005453
+trgm_candidate,lcu-lb-p9,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SPECIES,Lactobacillus lactis 1%,3,20040020020281 20040020046420 20040020046435
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SPECIES,Lactobacis acidophis,2,2004001710680 2004001710681
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,L. delbrueckii ssp. bulgaricus,1,200400200071517
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus delbrueckii ssp. bulgaricus,88,20040017014163 20040017014275 20040017014444
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus delbrueckii ssp. bulgaricus 10,7,20040020020240 20040020020278 20040020020280
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus delbrueckii ssp. bulgaricus분말,1,20040017017908
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus delbrueckii ssp. bulgaricus의생균으로10,1,20040017017266
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus.delbrueckii spp. bulgaricus,1,20040016020110
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus.delbrueckii spp. bulgaricus 15.3%,1,200400200061076
+trgm_candidate,lde-ckdb001,reject,TRGM-OTHER-SUBSP,Lactobacillus.delbrueckii spp. bulgaricus분말,4,20040017017788 20040017017792 20040017017844
+trgm_candidate,lde-ckdb001,reject,TRGM-SUBSP-UNSPECIFIED,LACTOBACILLUS DELBRUECKII BULGARICUS의 생균으로 10,1,20040017017127
+trgm_candidate,lde-ckdb001,reject,TRGM-SUBSP-UNSPECIFIED,LACTOBACILLUS DELBRUEKII BULGARICUS의 생균으로 10,1,20040017017596
+trgm_candidate,lde-ckdb001,reject,TRGM-SUBSP-UNSPECIFIED,LACTOBACILLUS DELBUEKII BULGARICUS의 생균으로 10,1,20040017017656
+trgm_candidate,lde-ckdb001,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus delbrueckii,2,20040020020334 20040020020380
+trgm_candidate,lla-cab701,reject,TRGM-OTHER-GENUS,L. lactis,1,200400200071517
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,LACTOCOCCUS LACTIS의 생균으로 100,4,2004001701730 20040017017626 20040017017671
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis,575,20040015070125 20040015070130 20040015070224
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis 1%,1,20040020020367
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis 9.9%,3,20040015110483 20040015110525 20040015110527
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis동결건조,6,2009001504722 2009001504724 2009001504726
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis분말,9,20040017017762 20040017017834 20040017017870
+trgm_candidate,lla-cab701,reject,TRGM-SUBSP-UNSPECIFIED,Lactococcus lactis의 생균으로 42,1,2004001701744
+trgm_candidate,lpa-abf21013,reject,TRGM-NONLIVE,Lactobacillus casei 0.21%,1,20040015110295
+trgm_candidate,lpa-abf21013,reject,TRGM-NONLIVE,Lactobacillus casei 30,1,20040020003103
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-REC,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-REC,Lacticaseibacillus paracasei HY7017 프로바이오틱스,6,2009002004740 2014001710746 2014001710747
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,0.04% Lactobacillus casei,1,20040015107623
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,L. casei 2%,1,20040020046431
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,L.casei 3%,1,20040015107355
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,L.casei로서1091%,2,20040020020208 2004002002097
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,L.casei로서10^9 1%,3,20040020020102 20040020020103 20040020020131
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 100,15,20040017017556 20040017017565 20040017017584
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 150,1,20040017017487
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 200,5,20040017017127 20040017017197 20040017017468
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lacticaseibacillus casei,456,20040015070116 20040015070125 20040015070130
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus Casei 5%,1,20040016020103
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei,21,20040015107500 20040017014378 20040017014379
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.2%,3,20040015107600 20120019007107 20120019007116
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.5%,1,2009001504717
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 10%,1,2004001602085
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1×10,1,20040015107383
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 3.9%,1,2004001602090
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5%,1,2004001704665
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5×10,1,20040015107459
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei동결건조,5,2009001504722 2009001504725 2009001504734
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei분말,26,20040015107430 20040015107464 200400170171013
+trgm_candidate,lpa-abf21013,reject,TRGM-OTHER-SPECIES,Lactobacillus casei의 생균으로 200,4,20040017017120 20040017017122 20040017017313
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lacticaseibacillus paracasei,522,20040015070293 20040015070301 20040015070355
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus paracasei,3,20040015107554 20040016020110 20040020020366
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus paracasei 12.5%,1,2004001704662
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus paracasei 5%,1,20040015107620
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus paracasei 5.6%,1,200400200061076
+trgm_candidate,lpa-abf21013,reject,TRGM-SUBSP-UNSPECIFIED,Lactobacillus paracasei분말,1,2011001701922
+trgm_candidate,lpa-bepc22,approve,TRGM-SPECIES,Lactobacillus paracasei,3,20040015107554 20040016020110 20040020020366
+trgm_candidate,lpa-bepc22,approve,TRGM-SPECIES,Lactobacillus paracasei 12.5%,1,2004001704662
+trgm_candidate,lpa-bepc22,approve,TRGM-SPECIES,Lactobacillus paracasei 5%,1,20040015107620
+trgm_candidate,lpa-bepc22,approve,TRGM-SPECIES,Lactobacillus paracasei 5.6%,1,200400200061076
+trgm_candidate,lpa-bepc22,approve,TRGM-SPECIES,Lactobacillus paracasei분말,1,2011001701922
+trgm_candidate,lpa-bepc22,reject,TRGM-NONLIVE,Lactobacillus casei 0.21%,1,20040015110295
+trgm_candidate,lpa-bepc22,reject,TRGM-NONLIVE,Lactobacillus casei 30,1,20040020003103
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,0.04% Lactobacillus casei,1,20040015107623
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,L. casei 2%,1,20040020046431
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,L.casei 3%,1,20040015107355
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,L.casei로서1091%,2,20040020020208 2004002002097
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,L.casei로서10^9 1%,3,20040020020102 20040020020103 20040020020131
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 100,15,20040017017556 20040017017565 20040017017584
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 150,1,20040017017487
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 200,5,20040017017127 20040017017197 20040017017468
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lacticaseibacillus casei,456,20040015070116 20040015070125 20040015070130
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus Casei 5%,1,20040016020103
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei,21,20040015107500 20040017014378 20040017014379
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.2%,3,20040015107600 20120019007107 20120019007116
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.5%,1,2009001504717
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 10%,1,2004001602085
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1×10,1,20040015107383
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 3.9%,1,2004001602090
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5%,1,2004001704665
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5×10,1,20040015107459
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei동결건조,5,2009001504722 2009001504725 2009001504734
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei분말,26,20040015107430 20040015107464 200400170171013
+trgm_candidate,lpa-bepc22,reject,TRGM-OTHER-SPECIES,Lactobacillus casei의 생균으로 200,4,20040017017120 20040017017122 20040017017313
+trgm_candidate,lpa-bepc22,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei HY7017 프로바이오틱스,6,2009002004740 2014001710746 2014001710747
+trgm_candidate,lpa-hy7017,approve,TRGM-SPECIES,Lactobacillus paracasei,3,20040015107554 20040016020110 20040020020366
+trgm_candidate,lpa-hy7017,approve,TRGM-SPECIES,Lactobacillus paracasei 12.5%,1,2004001704662
+trgm_candidate,lpa-hy7017,approve,TRGM-SPECIES,Lactobacillus paracasei 5%,1,20040015107620
+trgm_candidate,lpa-hy7017,approve,TRGM-SPECIES,Lactobacillus paracasei 5.6%,1,200400200061076
+trgm_candidate,lpa-hy7017,approve,TRGM-SPECIES,Lactobacillus paracasei분말,1,2011001701922
+trgm_candidate,lpa-hy7017,reject,TRGM-NONLIVE,Lactobacillus casei 0.21%,1,20040015110295
+trgm_candidate,lpa-hy7017,reject,TRGM-NONLIVE,Lactobacillus casei 30,1,20040020003103
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,0.04% Lactobacillus casei,1,20040015107623
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,L. casei 2%,1,20040020046431
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,L.casei 3%,1,20040015107355
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,L.casei로서1091%,2,20040020020208 2004002002097
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,L.casei로서10^9 1%,3,20040020020102 20040020020103 20040020020131
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 100,15,20040017017556 20040017017565 20040017017584
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 150,1,20040017017487
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,LACTOBACILLUS CASEI의 생균으로 200,5,20040017017127 20040017017197 20040017017468
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lacticaseibacillus casei,456,20040015070116 20040015070125 20040015070130
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus Casei 5%,1,20040016020103
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei,21,20040015107500 20040017014378 20040017014379
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.2%,3,20040015107600 20120019007107 20120019007116
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1.5%,1,2009001504717
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 10%,1,2004001602085
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 1×10,1,20040015107383
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 3.9%,1,2004001602090
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5%,1,2004001704665
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei 5×10,1,20040015107459
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei동결건조,5,2009001504722 2009001504725 2009001504734
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei분말,26,20040015107430 20040015107464 200400170171013
+trgm_candidate,lpa-hy7017,reject,TRGM-OTHER-SPECIES,Lactobacillus casei의 생균으로 200,4,20040017017120 20040017017122 20040017017313
+trgm_candidate,lpa-hy7017,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-atg-k2,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-atg-k2,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-atg-k2,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-atg-k2,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-atg-k2,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-atg-k2,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-atg-k2,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-atg-k2,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-atg-k2,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-belp53,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-belp53,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-belp53,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-belp53,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-belp53,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-belp53,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-belp53,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-belp53,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-belp53,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-cjlp133,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-cjlp133,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-cjlp133,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-cjlp133,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-cjlp133,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-cjlp133,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-cjlp133,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-cjlp133,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-cjlp133,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-hac01,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-hac01,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-hac01,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-hac01,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-hac01,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-hac01,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-hac01,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-hac01,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-hac01,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-ky1032,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-ky1032,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-ky1032,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-ky1032,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-ky1032,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-ky1032,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-ky1032,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-ky1032,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-ky1032,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-lmt1-48,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-lmt1-48,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-lmt1-48,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-lmt1-48,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-lmt1-48,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-lmt1-48,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-lmt1-48,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-lmt1-48,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-lmt1-48,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-nk151,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-nk151,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-nk151,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-nk151,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-nk151,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-nk151,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-nk151,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-nk151,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-nk151,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-pbs067,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-pbs067,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-pbs067,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-pbs067,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-pbs067,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-pbs067,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-pbs067,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-pbs067,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-pbs067,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-q180,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-q180,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-q180,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-q180,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-q180,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-q180,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-q180,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum TWK10 프로바이오틱스,13,200700170352416 200700170352520 200700170352530
+trgm_candidate,lpl-q180,reject,TRGM-SAME-SPECIES-L1,Lactobacillus plantarum TWK10 프로바이오틱스,6,200700170352383 200700170352385 200700170352412
+trgm_candidate,lpl-q180,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,"L.plantarum으로서",1,20040020020103
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,L.plantarum으로서109 1%,1,2004002002097
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,L.plantarum으로서10^9 1%,1,20040020020131
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus  plantarum,1,20040020020306
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum,7,20040015107554 200400200061051 20040020020366
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 1 X 100,1,20040020020322
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 1%,4,20040020020281 20040020020367 20040020046420
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 1.2%,1,20040015107600
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 21.7%,2,20040015110483 20040015110525
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 30%,1,20040016020110
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum 5%,1,20040015107620
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,Lactobacillus plantarum분말,2,2011001701922 2013002002421
+trgm_candidate,lpl-twk10,approve,TRGM-SPECIES,g:Lactobacillus plantarum 21.7%,1,20040015110527
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactbacillus plantarum,1,20040020001263
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum C29 프로바이오틱스와 발효대두분말의 복합물,7,20150010018130 20150010018132 20150010018134
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactiplantibacillus plantarum KC3,2,20160006007124 20160006007125
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactobacillus plantarum,7,20040020001208 20040020001237 20040020001247
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactobacillus plantarum 10%,1,20060020003786
+trgm_candidate,lpl-twk10,reject,TRGM-NONLIVE,Lactobacillus plantarum 사균체,1,20040020001246
+trgm_candidate,lpl-twk10,reject,TRGM-OTHER-REC,L. plantarum IM76과 B.longum IM55 복합물,3,20180012174163 20180012174208 20180012174269
+trgm_candidate,lpl-twk10,reject,TRGM-OTHER-REC,L. plantarum LC27과 B. longum LC67의 프로바이오틱스 복합물,4,200700170353196 20160006007128 20180012174400
+trgm_candidate,lpl-twk10,reject,TRGM-OTHER-REC,L.plantarum IM76과 B.longum IM55 복합물,5,20140017002471 20140017002490 20140017002589
+trgm_candidate,lpl-twk10,reject,TRGM-OTHER-SPECIES,Lactiplantibacillus paraplantarum,3,2017286000769 20172880193458 20172880193538
+trgm_candidate,lpl-twk10,reject,TRGM-OTHER-SPECIES,Lactobacillus paraplantarum,1,2013001702356
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,L. curvatus HY7601와 L. plantarum KY1032의 프로바이오틱스 복합물,38,200400150832478 2004001601264 200400170061669
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,L.plantarum CJLP133,25,200400200061695 200400200061821 200400200061955
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물,2,200700170353367 20100016005464
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum ATG-K2 프로바이오틱스,5,200700170353161 200700170353185 200700170353238
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum HAC01 프로바이오틱스,16,200700170352294 200700170352303 200700170352710
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum LMT1-48 프로바이오틱스,3,200700170353074 2019001431761 2019001431768
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물,1,202600044831
+trgm_candidate,lpl-twk10,reject,TRGM-SAME-SPECIES-L1,Lactiplantibacillus plantarum Q180,7,20160006007114 20160006007126 20160006007139
+trgm_candidate,lpl-twk10,review,TRGM-TYPO,LACTOBACILLUS PLANTRUM의 생균으로 100,2,200400170171055 20040017017683
+trgm_candidate,lsa-lb-p12,reject,TRGM-NONLIVE,Latilactobacillus sakei K040706 열처리배양건조물,1,20140017002708
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-REC,L.sakei Probio65,18,20040017059180 20040020001285 20040020001290
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-REC,Lactobacillus sakei Probio65,30,200400151071074 200400151071340 20040017059258
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-STRAIN,L.Sakei Probio 65동결건조,10,2005002000527 2005002000534 2005002000537
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-STRAIN,L.Sakei Probio 65동결분말,1,2005002000522
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-STRAIN,Lactobacillus sakai Probio 65,1,2005002000516
+trgm_candidate,lsa-lb-p12,reject,TRGM-OTHER-STRAIN,Lactobacillus sakei Probio65,1,20040020001281
+trgm_candidate,wci-cmu,reject,TRGM-SAME-SPECIES-L1,Weissella cibaria JW15 프로바이오틱스,6,2017278201631 2017278201634 20190016403142
+trgm_candidate,wci-jw15,reject,TRGM-SAME-SPECIES-L1,Weissella cibaria CMU 프로바이오틱스,4,200400200024056 200400200024140 200400200024141

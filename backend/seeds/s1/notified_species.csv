@@ -1,0 +1,20 @@
+id,notice_name,current_name,note
+notified-l-acidophilus,Lactobacillus acidophilus,Lactobacillus acidophilus,
+notified-l-casei,Lacticaseibacillus casei,Lacticaseibacillus casei,
+notified-l-gasseri,Lactobacillus gasseri,Lactobacillus gasseri,
+notified-l-delbrueckii-bulgaricus,Lactobacillus delbrueckii subsp. bulgaricus,Lactobacillus delbrueckii subsp. bulgaricus,
+notified-l-helveticus,Lactobacillus helveticus,Lactobacillus helveticus,
+notified-l-fermentum,Limosilactobacillus fermentum,Limosilactobacillus fermentum,
+notified-l-paracasei,Lacticaseibacillus paracasei,Lacticaseibacillus paracasei,
+notified-l-plantarum,Lactiplantibacillus plantarum,Lactiplantibacillus plantarum,
+notified-l-reuteri,Limosilactobacillus reuteri,Limosilactobacillus reuteri,
+notified-l-rhamnosus,Lacticaseibacillus rhamnosus,Lacticaseibacillus rhamnosus,
+notified-l-salivarius,Ligilactobacillus salivarius,Ligilactobacillus salivarius,
+notified-lc-lactis,Lactococcus lactis,Lactococcus lactis,
+notified-e-faecium,Enterococcus faecium,Enterococcus faecium,항생제 내성 유전자 및 독성 유전자가 없는 것에 한함
+notified-e-faecalis,Enterococcus faecalis,Enterococcus faecalis,항생제 내성 유전자 및 독성 유전자가 없는 것에 한함
+notified-s-thermophilus,Streptococcus thermophilus,Streptococcus thermophilus,
+notified-b-bifidum,Bifidobacterium bifidum,Bifidobacterium bifidum,
+notified-b-breve,Bifidobacterium breve,Bifidobacterium breve,
+notified-b-longum,Bifidobacterium longum,Bifidobacterium longum,
+notified-b-animalis-lactis,Bifidobacterium animalis subsp. lactis,Bifidobacterium animalis subsp. lactis,

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "p1-glucose-d2",
+    "input": {
+      "age_gate": "adult",
+      "age": 54,
+      "sex": "male",
+      "pregnancy": "none",
+      "diagnoses": ["diabetes"],
+      "domains": ["D2"],
+      "diet": ["general"],
+      "medications": ["glucose_lowering"],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "p2-bowel-d1",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "p3-pregnant-d1",
+    "input": {
+      "age_gate": "adult",
+      "age": 32,
+      "sex": "female",
+      "pregnancy": "pregnant",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["general"],
+      "medications": ["other"],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-1-immunocompromised",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": true,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-1-immunosuppressant",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": ["immunosuppressant"],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-2-central-line",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": true,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-3-hospitalized",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": true,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-4-short-bowel",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": true,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-5-heart-valve",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": true,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "hs-multi-with-pregnancy",
+    "input": {
+      "age_gate": "adult",
+      "age": 32,
+      "sex": "female",
+      "pregnancy": "pregnant",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["general"],
+      "medications": ["other"],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": true,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": true,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "ag-unchecked",
+    "input": {
+      "age_gate": null,
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "ag-minor",
+    "input": {
+      "age_gate": "minor",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D1"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "p4-pregnant-d2",
+    "input": {
+      "age_gate": "adult",
+      "age": 32,
+      "sex": "female",
+      "pregnancy": "pregnant",
+      "diagnoses": [],
+      "domains": ["D2"],
+      "diet": ["general"],
+      "medications": ["other"],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  },
+  {
+    "id": "empty-no-qualified-d3",
+    "input": {
+      "age_gate": "adult",
+      "age": 26,
+      "sex": "female",
+      "pregnancy": "none",
+      "diagnoses": [],
+      "domains": ["D3"],
+      "diet": ["lactose_sensitive"],
+      "medications": [],
+      "safety": {
+        "immunocompromised": false,
+        "central_line": false,
+        "hospitalized_or_acute": false,
+        "short_bowel": false,
+        "heart_valve": false,
+        "recent_surgery": false
+      }
+    }
+  }
+]

@@ -1,0 +1,114 @@
+/* 안내 상자·경고·결과 카드(Modern Indigo 시안). 토큰은 globals.css. */
+
+/* 안내 상자: 옅은 인디고. 주의는 앰버. */
+[data-gaps],
+[data-disclaimer],
+[data-empty-message],
+[data-step] [role="alert"] {
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: var(--tint);
+  color: var(--fg);
+}
+
+/* SW-1 고정 배너: 결과를 내려 읽어도 화면 위에 남는다(F-5). */
+.banner,
+.card-notice {
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--amber-line);
+  border-radius: 16px;
+  background: var(--amber);
+  color: var(--fg);
+}
+
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0 0 1rem;
+}
+
+.card-notice {
+  margin: 0.5rem 0;
+  font-weight: 600;
+}
+
+ul.soft-warnings {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+/* 결과 */
+[data-step="result"] h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+[data-step="result"] section {
+  min-width: 0;
+}
+
+.cards {
+  list-style: none;
+  padding: 0;
+}
+
+.cards > li,
+[data-product],
+[data-step="result"] > section[aria-label] > article {
+  margin-bottom: 0.9rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.strain-name {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.level {
+  display: inline-block;
+  margin: 0.5rem 0;
+  padding: 0.15rem 0.75rem;
+  border-radius: var(--pill);
+  background: var(--selected);
+  color: var(--on-selected);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+[data-step="result"] summary {
+  min-height: 48px;
+  padding: 0.75rem 0;
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cards summary {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+details.evidence dt {
+  font-weight: 600;
+}
+
+details.evidence dd {
+  margin: 0 0 0.25rem;
+}
+
+[data-step="result"] :is(ul, ol):not(.cards) {
+  padding-left: 1.2rem;
+}
+
+[data-step="result"] [role="status"] {
+  color: var(--accent);
+  font-weight: 700;
+}

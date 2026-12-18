@@ -1,0 +1,218 @@
+{
+  "pending_checked": 36978,
+  "decisions": {
+    "approve": 30716,
+    "reject": 6235,
+    "review": 27
+  },
+  "by_rule": [
+    {
+      "source": "C003_species",
+      "decision": "approve",
+      "rule": "L2-SPECIES",
+      "count": 30132
+    },
+    {
+      "source": "C003_token",
+      "decision": "approve",
+      "rule": "L1-TOKEN+REC",
+      "count": 289
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "approve",
+      "rule": "TRGM-SPECIES",
+      "count": 295
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-NONLIVE",
+      "count": 202
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-OTHER-GENUS",
+      "count": 1
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-OTHER-REC",
+      "count": 226
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-OTHER-SPECIES",
+      "count": 3398
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-OTHER-STRAIN",
+      "count": 15
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-OTHER-SUBSP",
+      "count": 105
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-SAME-SPECIES-L1",
+      "count": 1155
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "reject",
+      "rule": "TRGM-SUBSP-UNSPECIFIED",
+      "count": 1133
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "review",
+      "rule": "TRGM-TYPO",
+      "count": 26
+    },
+    {
+      "source": "trgm_candidate",
+      "decision": "review",
+      "rule": "TRGM-UNPARSED",
+      "count": 1
+    }
+  ],
+  "by_strain": {
+    "bbi-nk175": {
+      "approve": 1109,
+      "reject": 1724,
+      "review": 2
+    },
+    "bbr-b-3": {
+      "approve": 827,
+      "reject": 5
+    },
+    "bco-bc99": {
+      "approve": 561,
+      "reject": 22
+    },
+    "bco-snz-1969": {
+      "approve": 583
+    },
+    "bco-unique-is-2": {
+      "approve": 561,
+      "reject": 22
+    },
+    "blo-nk46": {
+      "approve": 1426,
+      "reject": 17,
+      "review": 5
+    },
+    "lcu-hy7601": {
+      "approve": 41,
+      "reject": 11
+    },
+    "lcu-lb-p9": {
+      "approve": 14,
+      "reject": 38
+    },
+    "lde-ckdb001": {
+      "approve": 3,
+      "reject": 114
+    },
+    "lga-bnr17": {
+      "approve": 455
+    },
+    "lla-cab701": {
+      "approve": 11,
+      "reject": 600
+    },
+    "lmu-nk41": {
+      "approve": 4
+    },
+    "lpa-abf21013": {
+      "approve": 37,
+      "reject": 1094
+    },
+    "lpa-bepc22": {
+      "approve": 568,
+      "reject": 563
+    },
+    "lpa-hy7017": {
+      "approve": 572,
+      "reject": 559
+    },
+    "lpl-atg-k2": {
+      "approve": 2381,
+      "reject": 146,
+      "review": 2
+    },
+    "lpl-belp53": {
+      "approve": 2378,
+      "reject": 149,
+      "review": 2
+    },
+    "lpl-cjlp133": {
+      "approve": 2401,
+      "reject": 126,
+      "review": 2
+    },
+    "lpl-hac01": {
+      "approve": 2392,
+      "reject": 135,
+      "review": 2
+    },
+    "lpl-ky1032": {
+      "approve": 2414,
+      "reject": 113,
+      "review": 2
+    },
+    "lpl-lmt1-48": {
+      "approve": 2379,
+      "reject": 148,
+      "review": 2
+    },
+    "lpl-nk151": {
+      "approve": 2377,
+      "reject": 150,
+      "review": 2
+    },
+    "lpl-pbs067": {
+      "approve": 2376,
+      "reject": 151,
+      "review": 2
+    },
+    "lpl-q180": {
+      "approve": 2383,
+      "reject": 144,
+      "review": 2
+    },
+    "lpl-twk10": {
+      "approve": 2395,
+      "reject": 132,
+      "review": 2
+    },
+    "lsa-lb-p12": {
+      "approve": 27,
+      "reject": 62
+    },
+    "wci-cmu": {
+      "approve": 17,
+      "reject": 6
+    },
+    "wci-jw15": {
+      "approve": 19,
+      "reject": 4
+    },
+    "wco-wikim51": {
+      "approve": 5
+    }
+  },
+  "applied": {
+    "approved": 30716,
+    "rejected": 6235
+  }
+}

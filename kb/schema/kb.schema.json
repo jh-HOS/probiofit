@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://probiofit.local/kb.schema.json",
+  "title": "ProBio Fit KB v1",
+  "description": "웹·앱이 번들하는 공개 kb.json 형식(PRD 부록 A). 백엔드 전용 필드(source_ref, reviewer, is_current 등)와 원천 테이블(source_registry, med_category_map)은 넣지 않는다. sha256은 kb.json 밖(JS 번들 상수)에 둔다(NFR-4, AR-S2). v1(2026-12-17): 근거는 식약처 인정(개별인정·고시형)만, 문헌·등급 구간 없음.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kb_version",
+    "published_at",
+    "feature_product_match",
+    "strains",
+    "approvals",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": { "const": "1" },
+    "kb_version": { "$ref": "kb-defs.schema.json#/$defs/semver" },
+    "published_at": { "$ref": "kb-defs.schema.json#/$defs/datetime" },
+    "feature_product_match": { "type": "boolean" },
+    "strains": { "type": "array", "items": { "$ref": "#/$defs/strain" } },
+    "approvals": {
+      "type": "array",
+      "items": { "$ref": "kb-defs.schema.json#/$defs/approval" }
+    },
+    "display": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "anyOf": [
+          { "required": ["text"] },
+          { "required": ["order"] },
+          { "required": ["expanded"] }
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "text": { "type": "string", "pattern": "\\S", "maxLength": 500 },
+          "order": { "type": "integer", "minimum": 0 },
+          "expanded": { "type": "boolean" }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": { "$ref": "kb-defs.schema.json#/$defs/warning" }
+    },
+    "products": {
+      "type": "array",
+      "items": { "$ref": "kb-defs.schema.json#/$defs/product" }
+    },
+    "product_strain_links": {
+      "type": "array",
+      "items": { "$ref": "kb-defs.schema.json#/$defs/product_strain_link" }
+    }
+  },
+  "if": { "properties": { "feature_product_match": { "const": true } } },
+  "then": { "required": ["products", "product_strain_links"] },
+  "else": {
+    "not": {
+      "anyOf": [
+        { "required": ["products"] },
+        { "required": ["product_strain_links"] }
+      ]
+    }
+  },
+  "$defs": {
+    "strain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "genus",
+        "species",
+        "subspecies",
+        "strain_designation",
+        "culture_collection_tokens",
+        "former_names",
+        "display_name",
+        "kb_status",
+        "contraindication_flags"
+      ],
+      "properties": {
+        "id": { "$ref": "kb-defs.schema.json#/$defs/id" },
+        "genus": { "type": "string", "pattern": "^[A-Z][a-z]+$" },
+        "species": { "type": "string", "pattern": "^[a-z]+$" },
+        "subspecies": { "type": ["string", "null"], "pattern": "^[a-z]+$" },
+        "strain_designation": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "culture_collection_tokens": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2,8} [0-9A-Z][0-9A-Za-z-]*$"
+          }
+        },
+        "former_names": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 128 }
+        },
+        "display_name": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "kb_status": { "enum": ["candidate", "verified"] },
+        "contraindication_flags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["yeast"] }
+        }
+      }
+    }
+  }
+}

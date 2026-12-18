@@ -1,0 +1,225 @@
+{
+  "schema_version": "1",
+  "kb_version": "0.1.0",
+  "published_at": "2026-12-09T09:00:00+09:00",
+  "feature_product_match": false,
+  "strains": [
+    {
+      "id": "lrh-gg",
+      "genus": "Lacticaseibacillus",
+      "species": "rhamnosus",
+      "subspecies": null,
+      "strain_designation": "GG",
+      "culture_collection_tokens": ["ATCC 53103"],
+      "former_names": ["Lactobacillus rhamnosus"],
+      "display_name": "Lacticaseibacillus rhamnosus GG (ATCC 53103)",
+      "kb_status": "candidate",
+      "contraindication_flags": []
+    },
+    {
+      "id": "lac-species",
+      "genus": "Lactobacillus",
+      "species": "acidophilus",
+      "subspecies": null,
+      "strain_designation": null,
+      "culture_collection_tokens": [],
+      "former_names": [],
+      "display_name": "Lactobacillus acidophilus (종 수준 인정)",
+      "kb_status": "candidate",
+      "contraindication_flags": []
+    }
+  ],
+  "approvals": [
+    {
+      "id": "appr-notified-lrh",
+      "type": "notified",
+      "recognition_no": null,
+      "ingredient_name": "프로바이오틱스(고시형, 예제)",
+      "level": "species",
+      "source": "mfds_code",
+      "strain_ids": ["lrh-gg"],
+      "domains": ["D1"]
+    },
+    {
+      "id": "appr-notified-lac",
+      "type": "notified",
+      "recognition_no": null,
+      "ingredient_name": "프로바이오틱스(고시형, 예제)",
+      "level": "species",
+      "source": "mfds_code",
+      "domains": ["D1"],
+      "strain_ids": ["lac-species"]
+    }
+  ],
+  "warnings": [
+    {
+      "id": "w-ag",
+      "rule_id": "AG",
+      "text": "이 서비스는 19세 이상 성인을 위한 정보입니다.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-hs-1",
+      "rule_id": "HS-1",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-hs-2",
+      "rule_id": "HS-2",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-hs-3",
+      "rule_id": "HS-3",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-hs-4",
+      "rule_id": "HS-4",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-hs-5",
+      "rule_id": "HS-5",
+      "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-1",
+      "rule_id": "SW-1",
+      "text": "임신·수유 중이면 섭취 전 의사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-2",
+      "rule_id": "SW-2",
+      "text": "항생제를 복용 중이면 섭취 시점을 약사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-3",
+      "rule_id": "SW-3",
+      "text": "항진균제를 복용 중이면 효모 균주 섭취를 약사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-4",
+      "rule_id": "SW-4",
+      "text": "복용 중인 약을 임의로 바꾸거나 중단하지 마세요. 의사·약사와 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-5",
+      "rule_id": "SW-5",
+      "text": "최근 큰 수술을 받았다면 의료진과 상담하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-sw-6",
+      "rule_id": "SW-6",
+      "text": "제품의 원재료 표시를 확인하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    },
+    {
+      "id": "w-preg-notice",
+      "rule_id": "PREG_NOTICE",
+      "text": "이 균주의 연구에 임신부가 포함되었는지 확인하세요.",
+      "version": 1,
+      "citation": {
+        "type": "team_policy",
+        "title": "ProBio Fit 팀 정책: 상담 권고",
+        "url": null,
+        "checked_at": "2026-12-09",
+        "attribution": "ProBio Fit 팀 작성."
+      }
+    }
+  ]
+}

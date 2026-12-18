@@ -1,0 +1,25 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+out/
+.next/
+coverage/
+.env
+.env.*
+!.env.example
+.omc/
+
+# web (A5)
+next-env.d.ts
+web/public/kb.json
+web/src/generated/
+*.tsbuildinfo
+out-on/
+/.vercel-stage/
+
+# I0030 원본 내려받기(S11, 내부 전용)
+/I0030*.csv

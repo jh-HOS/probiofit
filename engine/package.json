@@ -1,0 +1,19 @@
+{
+  "name": "@probiofit/engine",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "sideEffects": false,
+  "scripts": {
+    "bench": "node --no-warnings bench/match-bench.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:browser": "vitest run --config vitest.browser.config.mjs --reporter=dot",
+    "test": "vitest run --reporter=dot && node scripts/check-determinism.mjs"
+  },
+  "devDependencies": {
+    "@vitest/browser-playwright": "5.1.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

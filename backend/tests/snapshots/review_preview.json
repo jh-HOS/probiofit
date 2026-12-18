@@ -1,0 +1,25 @@
+{
+  "after_digest": "322017f91af3c26046d72450074324c6def4914e992317358c69ab5e00b1c0af",
+  "base_digest": "6866079fa2d40b3f6c0bff58b6f6fa89d44801a5c7cdd8984b49185f05b7a3ed",
+  "engine_version": "fake-1",
+  "results": [
+    {
+      "after": [
+        "lrh-gg:appr-new",
+        "lrh-gg:appr-notified-lrh"
+      ],
+      "before": [
+        "lac-species:appr-notified-lac",
+        "lrh-gg:appr-notified-lrh"
+      ],
+      "changed": true,
+      "id": "d1"
+    },
+    {
+      "after": [],
+      "before": [],
+      "changed": false,
+      "id": "d2"
+    }
+  ]
+}

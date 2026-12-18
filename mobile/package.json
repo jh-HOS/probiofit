@@ -1,0 +1,19 @@
+{
+  "name": "probiofit-mobile",
+  "private": true,
+  "scripts": {
+    "sync": "node sync.mjs",
+    "test:bundle": "npm run sync && node test-bundle.mjs",
+    "test:security": "npm run sync && node test-security.mjs",
+    "test:nav": "npm run sync && node test-app-nav.mjs",
+    "test:status": "npm run sync && node test-app-status.mjs",
+    "test:golden": "npm run sync && node test-golden.mjs",
+    "test:store": "node test-store.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/cli": "9.2.0",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0"
+  }
+}

@@ -1,0 +1,259 @@
+/* 단계 표시·질문 화면(Modern Indigo 시안). 토큰은 globals.css. */
+
+/* 단계 표시: 알약 묶음 안에서 현재 단계만 채운다. */
+.journey {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+  margin: 0 0 1.5rem;
+  padding: 0.3rem;
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.journey span {
+  flex: 1 1 auto;
+  padding: 0.35rem 0.6rem;
+  border-radius: var(--pill);
+  text-align: center;
+}
+
+.journey [aria-current] {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 800;
+}
+
+/* 단계 제목 + 작은 캐릭터 */
+.step-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.step-heading h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 7vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  outline: none;
+}
+
+.step-heading .friends {
+  width: 7.5rem;
+  margin: 0;
+}
+
+/* 질문 카드 */
+[data-question] {
+  margin: 0 0 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+[data-question] input,
+[data-step="result"] h3 {
+  scroll-margin-block: 6rem;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+[data-question] legend,
+label.field {
+  margin-bottom: 0.75rem;
+  padding: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+label.field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.age-note,
+.safety-legend .muted {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* 나이: 라벨·입력 한 줄, 안내는 아래 줄(입력과 따로 낭독, #9) */
+.age-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.age-row label.field {
+  margin: 0;
+}
+
+.age-note {
+  flex-basis: 100%;
+}
+
+[data-question] input[type="number"] {
+  display: block;
+  width: 100%;
+  max-width: 12rem;
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--muted);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--fg);
+  font: inherit;
+}
+
+[data-question] input[type="number"]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 0;
+  border-color: var(--brand);
+}
+
+/* 선택지: 알약 칩. 기본 입력은 화면에서만 감추고 라벨에 초점·선택 표시를 옮긴다. */
+[data-question] fieldset:not(:has(fieldset)),
+[data-question] fieldset > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+[data-question] fieldset > div,
+[data-question] fieldset > p {
+  flex-basis: 100%;
+}
+
+label.opt {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--pill);
+  background: var(--surface);
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+label.opt input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+label.opt:has(:checked) {
+  border-color: transparent;
+  background: var(--selected);
+  color: var(--on-selected);
+  font-weight: 800;
+}
+
+label.opt:has(:checked)::before {
+  content: "✓";
+  /* biome-ignore lint/suspicious/noDuplicateProperties: Safari 17.4 미만 대체값 */
+  content: "✓" / "";
+}
+
+label.opt:has(:focus-visible) {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+[data-question] fieldset:disabled label.opt {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* 안전성 체크: 항목마다 한 줄, 예·아니오는 오른쪽 알약 */
+[data-question] legend.safety-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 0.75rem;
+  width: 100%;
+}
+
+[data-question] fieldset.yesno {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+[data-question] .yesno legend {
+  float: left;
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+[data-question] fieldset.yesno label.opt {
+  flex: 0 0 auto;
+  justify-content: center;
+  padding-inline: 0.9rem;
+}
+
+/* 현재 건강 상태 1·2·3 번호(문구는 KB 표시 설정 그대로, 번호만 화면에서 붙인다). */
+[data-step="health"] form {
+  counter-reset: health-q;
+}
+
+[data-step="health"]
+  [data-question]:not([data-question="safety"])
+  > fieldset
+  > legend::before {
+  counter-increment: health-q;
+  content: counter(health-q) ". ";
+}
+
+/* 단계 버튼 */
+:is([data-step="input"], [data-step="health"], [data-step="result"])
+  button:not(.result-tools button) {
+  width: 100%;
+  margin-top: 0.6rem;
+}
+
+form button[type="submit"] {
+  min-height: 56px;
+  margin-top: 1rem;
+  font-size: 1.05rem;
+}
+
+.result-tools {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1rem;
+}

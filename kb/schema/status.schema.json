@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://probiofit.local/status.schema.json",
+  "title": "ProBio Fit 상태 파일 v0",
+  "description": "정적 호스팅의 status.json(PRD §0.6·NFR-9·부록 C.3). 웹·앱이 시작할 때 입력 전에 한 번만 읽는다. 끄기 전용: 결과 중지(halted)와 제품 매칭 끄기(product_match_disabled)만 표현할 수 있고, 무엇을 켜는 키는 없다(additionalProperties false). halted false는 중지 해제(빌드 상태로 복귀)일 뿐 켜기가 아니다. 건강정보·사용자 정보 없음. 변경은 승인된 PR 머지로만.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "halted", "product_match_disabled", "notice"],
+  "properties": {
+    "schema_version": { "const": "0" },
+    "halted": {
+      "type": "boolean",
+      "description": "true면 새 입력과 결과 생성을 막고 안내만 보인다(새 세션부터)."
+    },
+    "product_match_disabled": {
+      "type": "boolean",
+      "description": "true면 빌드 플래그가 ON이어도 제품 섹션을 숨긴다. false는 빌드 플래그를 따를 뿐 켜지 않는다."
+    },
+    "notice": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "사용자에게 보일 운영 안내 한두 문장. 없으면 null."
+    }
+  }
+}

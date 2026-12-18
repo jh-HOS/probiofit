@@ -1,0 +1,119 @@
+{
+  "after_digest": "322017f91af3c26046d72450074324c6def4914e992317358c69ab5e00b1c0af",
+  "base_digest": "6866079fa2d40b3f6c0bff58b6f6fa89d44801a5c7cdd8984b49185f05b7a3ed",
+  "engine_version": "0.2.0",
+  "results": [
+    {
+      "after": {
+        "banner": null,
+        "card_notice": null,
+        "cards": [],
+        "empty": true,
+        "empty_reason": "no_qualified",
+        "kb_version": "0.1.0",
+        "products": [],
+        "rules": [],
+        "sections": [
+          {
+            "cards": [],
+            "domain": "D1",
+            "excluded": [
+              {
+                "reasons": [
+                  "not_verified"
+                ],
+                "strain_id": "lrh-gg"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "warnings": []
+      },
+      "before": {
+        "banner": null,
+        "card_notice": null,
+        "cards": [],
+        "empty": true,
+        "empty_reason": "no_qualified",
+        "kb_version": "0.1.0",
+        "products": [],
+        "rules": [],
+        "sections": [
+          {
+            "cards": [],
+            "domain": "D1",
+            "excluded": [
+              {
+                "reasons": [
+                  "not_verified"
+                ],
+                "strain_id": "lac-species"
+              },
+              {
+                "reasons": [
+                  "not_verified"
+                ],
+                "strain_id": "lrh-gg"
+              }
+            ]
+          }
+        ],
+        "status": "ok",
+        "warnings": []
+      },
+      "changed": true,
+      "id": "p-d1"
+    },
+    {
+      "after": {
+        "cards": [],
+        "products": [],
+        "rules": [
+          "HS-4"
+        ],
+        "status": "hard_stop",
+        "warnings": [
+          {
+            "citation": {
+              "attribution": "ProBio Fit 팀 작성.",
+              "checked_at": "2026-12-09",
+              "title": "ProBio Fit 팀 정책: 상담 권고",
+              "type": "team_policy",
+              "url": null
+            },
+            "id": "w-hs-4",
+            "rule_id": "HS-4",
+            "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+            "version": 1
+          }
+        ]
+      },
+      "before": {
+        "cards": [],
+        "products": [],
+        "rules": [
+          "HS-4"
+        ],
+        "status": "hard_stop",
+        "warnings": [
+          {
+            "citation": {
+              "attribution": "ProBio Fit 팀 작성.",
+              "checked_at": "2026-12-09",
+              "title": "ProBio Fit 팀 정책: 상담 권고",
+              "type": "team_policy",
+              "url": null
+            },
+            "id": "w-hs-4",
+            "rule_id": "HS-4",
+            "text": "이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.",
+            "version": 1
+          }
+        ]
+      },
+      "changed": false,
+      "id": "hs-4"
+    }
+  ]
+}

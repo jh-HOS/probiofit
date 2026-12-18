@@ -1,0 +1,14 @@
+id,rule_id,text,source_ref,version,citation_type,citation_title,citation_url,citation_checked_at,citation_attribution
+w-ag,AG,이 서비스는 19세 이상 성인을 위한 정보입니다.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-hs-1,HS-1,이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-hs-2,HS-2,이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-hs-3,HS-3,이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-hs-4,HS-4,이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-hs-5,HS-5,이 조건에서는 프로바이오틱스 정보를 제공하지 않습니다. 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-1,SW-1,임신·수유 중이면 섭취 전 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-2,SW-2,항생제를 복용 중이면 섭취 시점을 약사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-3,SW-3,항진균제를 복용 중이면 효모 균주 섭취를 약사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-4,SW-4,복용 중인 약을 임의로 바꾸거나 중단하지 마세요. 의사·약사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-5,SW-5,최근 큰 수술을 받았다면 의료진과 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-sw-6,SW-6,제품의 원재료 표시를 확인하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.
+w-preg-notice,PREG_NOTICE,식약처 인정은 임신·수유 중 안전성을 확인한 것이 아닙니다. 섭취 전 의사와 상담하세요.,team_policy:12-17,1,team_policy,ProBio Fit 팀 정책: 상담 권고,,2026-12-17,ProBio Fit 팀 작성.

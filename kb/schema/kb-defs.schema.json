@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://probiofit.local/kb-defs.schema.json",
+  "title": "ProBio Fit KB v0 공용 정의",
+  "description": "kb.schema.json이 참조하는 기본형과 승인·경고·제품 엔터티.",
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$" },
+    "text": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "semver": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "datetime": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "https_url": { "type": "string", "pattern": "^https://\\S+$" },
+    "pmid": { "type": "string", "pattern": "^[1-9]\\d{0,8}$" },
+    "domain": { "enum": ["D1", "D2", "D3", "D4"] },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "recognition_no",
+        "level",
+        "source",
+        "strain_ids"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "enum": ["notified", "individual"] },
+        "recognition_no": { "type": ["string", "null"], "minLength": 1 },
+        "ingredient_name": { "$ref": "#/$defs/text" },
+        "function_text_raw": { "type": "string", "minLength": 1 },
+        "caution_text_raw": { "type": "string", "minLength": 1 },
+        "level": { "enum": ["species", "ingredient"] },
+        "source": { "enum": ["i0040", "mfds_code"] },
+        "domains": {
+          "description": "인정 기능성이 관련된 관심 영역(큐레이터 기록). 카드는 이 값이 사용자 관심 영역과 맞는 균주에만 나온다(§5.3). 고시형 프로바이오틱스는 D1",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/domain" }
+        },
+        "strain_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        }
+      }
+    },
+    "warning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "rule_id", "text", "version", "citation"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "rule_id": {
+          "type": "string",
+          "pattern": "^(AG|HS-[1-5]|SW-[1-6]|PREG_NOTICE)$"
+        },
+        "text": { "$ref": "#/$defs/text" },
+        "version": { "type": "integer", "minimum": 1 },
+        "citation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "title", "url", "checked_at", "attribution"],
+          "properties": {
+            "type": {
+              "enum": ["pubmed", "mfds_code", "i0040", "nih_ods", "team_policy"]
+            },
+            "title": { "$ref": "#/$defs/text" },
+            "url": {
+              "oneOf": [{ "$ref": "#/$defs/https_url" }, { "type": "null" }]
+            },
+            "checked_at": { "$ref": "#/$defs/date" },
+            "attribution": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        }
+      }
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["report_no", "strain_id_token_present"],
+      "properties": {
+        "report_no": { "type": "string", "pattern": "^[0-9-]{6,32}$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "company": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "raw_material_text": { "type": "string", "minLength": 1 },
+        "chng_dt": { "$ref": "#/$defs/date" },
+        "strain_id_token_present": { "type": "boolean" }
+      }
+    },
+    "product_strain_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_id",
+        "strain_id",
+        "match_level",
+        "publishable",
+        "source",
+        "status"
+      ],
+      "properties": {
+        "product_id": { "type": "string", "pattern": "^[0-9-]{6,32}$" },
+        "strain_id": { "$ref": "#/$defs/id" },
+        "match_level": { "enum": ["L1", "L2"] },
+        "publishable": { "const": true },
+        "manual_source_url": { "$ref": "#/$defs/https_url" },
+        "matched_source_string": { "type": "string", "minLength": 1 },
+        "source": {
+          "enum": ["C003_token", "C003_species", "manual", "trgm_candidate"]
+        },
+        "status": { "const": "approved" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "match_level": { "const": "L1" } } },
+          "then": {
+            "properties": { "source": { "enum": ["C003_token", "manual"] } }
+          }
+        },
+        {
+          "if": { "properties": { "source": { "const": "manual" } } },
+          "then": { "required": ["manual_source_url"] }
+        },
+        {
+          "if": { "properties": { "source": { "const": "C003_species" } } },
+          "then": { "properties": { "match_level": { "const": "L2" } } }
+        },
+        {
+          "if": { "properties": { "source": { "const": "C003_token" } } },
+          "then": { "properties": { "match_level": { "const": "L1" } } }
+        }
+      ]
+    }
+  }
+}
